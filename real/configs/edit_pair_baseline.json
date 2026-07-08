@@ -1,0 +1,10 @@
+{
+  "check_edit_order": false,
+  "calculate_descriptors": true,
+  "require_single_component": true,
+  "require_protected_atoms": true,
+  "allowed_elements": ["B", "C", "N", "O", "F", "P", "S", "Cl", "Br", "I"],
+  "max_pairs_per_molecule": null,
+  "seed": 42,
+  "soft_overlap_distance_threshold": 2
+}

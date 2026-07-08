@@ -1,0 +1,6 @@
+molecule_id,smiles
+mol_001,Cc1ccccc1
+mol_002,CCOc1ccccc1
+mol_003,CC(=O)Nc1ccc(O)cc1
+mol_004,COc1ccc(CN)cc1
+mol_005,CCN(CC)CCOc1ccc2ccccc2c1

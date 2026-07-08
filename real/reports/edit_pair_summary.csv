@@ -1,0 +1,6 @@
+molecule_id,edit_count,unordered_pair_count,hard_conflict_count,non_conflict_pair_count,successful_double_edit_count,failed_double_edit_count,valid_pair_count
+mol_001,23,253,253,0,0,0,0
+mol_002,84,3486,3423,63,63,0,63
+mol_003,125,7750,5404,2346,2346,0,2346
+mol_004,94,4371,2162,2209,2209,0,2209
+mol_005,87,3741,3667,74,64,10,64

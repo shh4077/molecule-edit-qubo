@@ -1,0 +1,48 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Virtual environments
+.env
+.venv/
+venv/
+env/
+conda-env/
+
+# IDE
+.vscode/
+.idea/
+
+# CReM databases
+**/chembl33_sa2_f5.db
+**/chembl33_sa2_f5.db.gz
+**/*.db-journal
+
+# Generated candidate and optimization data
+real/data/candidates/
+real/data/pairs/
+real/data/selected/
+
+# Temporary outputs
+tmp/
+temp/
+logs/
+*.log
+
+# Model checkpoints
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# Secrets
+.env.*
+*.pem
+*.key

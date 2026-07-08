@@ -1,0 +1,6 @@
+input_id,input_smiles,input_canonical_smiles,input_scaffold_smiles,protected_ids,raw_candidate_count,sanitized_count,valid_count,accepted_count,sanitize_failed_count,disallowed_element_count,size_rejected_count,identical_removed_count,duplicate_removed_count,scaffold_preserved_count,crem_error
+mol_001,Cc1ccccc1,Cc1ccccc1,c1ccccc1,"[1, 2, 3, 4, 5, 6]",23,23,23,23,0,0,0,0,0,23,
+mol_002,CCOc1ccccc1,CCOc1ccccc1,c1ccccc1,"[3, 4, 5, 6, 7, 8]",84,84,84,84,0,0,0,0,0,71,
+mol_003,CC(=O)Nc1ccc(O)cc1,CC(=O)Nc1ccc(O)cc1,c1ccccc1,"[4, 5, 6, 7, 9, 10]",125,125,125,125,0,0,0,0,0,105,
+mol_004,COc1ccc(CN)cc1,COc1ccc(CN)cc1,c1ccccc1,"[2, 3, 4, 5, 8, 9]",94,94,94,94,0,0,0,0,0,92,
+mol_005,CCN(CC)CCOc1ccc2ccccc2c1,CCN(CC)CCOc1ccc2ccccc2c1,c1ccc2ccccc2c1,"[8, 9, 10, 11, 12, 13, 14, 15, 16, 17]",87,87,87,87,0,0,0,0,0,24,

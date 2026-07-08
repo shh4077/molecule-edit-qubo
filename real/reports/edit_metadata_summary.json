@@ -1,0 +1,243 @@
+{
+  "by_input_status_counts": {
+    "mol_001": {
+      "success": 23
+    },
+    "mol_002": {
+      "success": 84
+    },
+    "mol_003": {
+      "success": 125
+    },
+    "mol_004": {
+      "success": 94
+    },
+    "mol_005": {
+      "success": 87
+    }
+  },
+  "method_counts": {
+    "crem_rerun_atom_props": 413
+  },
+  "non_success_examples": [],
+  "status_counts": {
+    "success": 413
+  },
+  "success_examples": [
+    {
+      "affected_original_atom_indices": [
+        0,
+        1
+      ],
+      "attachment_atom_indices": [
+        1
+      ],
+      "candidate_id": "mol_001_edit_0001",
+      "edit_site_key": "att=1|removed=0|old=C[*:1]",
+      "inserted_atom_indices": [
+        6
+      ],
+      "metadata_recovery_method": "crem_rerun_atom_props",
+      "new_fragment": "Br[*:1]",
+      "old_fragment": "C[*:1]",
+      "removed_atom_indices": [
+        0
+      ]
+    },
+    {
+      "affected_original_atom_indices": [
+        0,
+        1
+      ],
+      "attachment_atom_indices": [
+        1
+      ],
+      "candidate_id": "mol_001_edit_0002",
+      "edit_site_key": "att=1|removed=0|old=C[*:1]",
+      "inserted_atom_indices": [
+        6,
+        7
+      ],
+      "metadata_recovery_method": "crem_rerun_atom_props",
+      "new_fragment": "CC[*:1]",
+      "old_fragment": "C[*:1]",
+      "removed_atom_indices": [
+        0
+      ]
+    },
+    {
+      "affected_original_atom_indices": [
+        0,
+        1
+      ],
+      "attachment_atom_indices": [
+        1
+      ],
+      "candidate_id": "mol_001_edit_0003",
+      "edit_site_key": "att=1|removed=0|old=C[*:1]",
+      "inserted_atom_indices": [
+        6,
+        7,
+        8
+      ],
+      "metadata_recovery_method": "crem_rerun_atom_props",
+      "new_fragment": "CC(C)[*:1]",
+      "old_fragment": "C[*:1]",
+      "removed_atom_indices": [
+        0
+      ]
+    },
+    {
+      "affected_original_atom_indices": [
+        0,
+        1
+      ],
+      "attachment_atom_indices": [
+        1
+      ],
+      "candidate_id": "mol_001_edit_0004",
+      "edit_site_key": "att=1|removed=0|old=C[*:1]",
+      "inserted_atom_indices": [
+        6,
+        7,
+        8
+      ],
+      "metadata_recovery_method": "crem_rerun_atom_props",
+      "new_fragment": "CCC[*:1]",
+      "old_fragment": "C[*:1]",
+      "removed_atom_indices": [
+        0
+      ]
+    },
+    {
+      "affected_original_atom_indices": [
+        0,
+        1
+      ],
+      "attachment_atom_indices": [
+        1
+      ],
+      "candidate_id": "mol_001_edit_0005",
+      "edit_site_key": "att=1|removed=0|old=C[*:1]",
+      "inserted_atom_indices": [
+        6,
+        7,
+        8
+      ],
+      "metadata_recovery_method": "crem_rerun_atom_props",
+      "new_fragment": "CC(=O)[*:1]",
+      "old_fragment": "C[*:1]",
+      "removed_atom_indices": [
+        0
+      ]
+    },
+    {
+      "affected_original_atom_indices": [
+        0,
+        1
+      ],
+      "attachment_atom_indices": [
+        1
+      ],
+      "candidate_id": "mol_001_edit_0006",
+      "edit_site_key": "att=1|removed=0|old=C[*:1]",
+      "inserted_atom_indices": [
+        6,
+        7,
+        8
+      ],
+      "metadata_recovery_method": "crem_rerun_atom_props",
+      "new_fragment": "CCO[*:1]",
+      "old_fragment": "C[*:1]",
+      "removed_atom_indices": [
+        0
+      ]
+    },
+    {
+      "affected_original_atom_indices": [
+        0,
+        1
+      ],
+      "attachment_atom_indices": [
+        1
+      ],
+      "candidate_id": "mol_001_edit_0007",
+      "edit_site_key": "att=1|removed=0|old=C[*:1]",
+      "inserted_atom_indices": [
+        6
+      ],
+      "metadata_recovery_method": "crem_rerun_atom_props",
+      "new_fragment": "Cl[*:1]",
+      "old_fragment": "C[*:1]",
+      "removed_atom_indices": [
+        0
+      ]
+    },
+    {
+      "affected_original_atom_indices": [
+        0,
+        1
+      ],
+      "attachment_atom_indices": [
+        1
+      ],
+      "candidate_id": "mol_001_edit_0008",
+      "edit_site_key": "att=1|removed=0|old=C[*:1]",
+      "inserted_atom_indices": [
+        6,
+        7
+      ],
+      "metadata_recovery_method": "crem_rerun_atom_props",
+      "new_fragment": "CN[*:1]",
+      "old_fragment": "C[*:1]",
+      "removed_atom_indices": [
+        0
+      ]
+    },
+    {
+      "affected_original_atom_indices": [
+        0,
+        1
+      ],
+      "attachment_atom_indices": [
+        1
+      ],
+      "candidate_id": "mol_001_edit_0009",
+      "edit_site_key": "att=1|removed=0|old=C[*:1]",
+      "inserted_atom_indices": [
+        6,
+        7,
+        8
+      ],
+      "metadata_recovery_method": "crem_rerun_atom_props",
+      "new_fragment": "CN(C)[*:1]",
+      "old_fragment": "C[*:1]",
+      "removed_atom_indices": [
+        0
+      ]
+    },
+    {
+      "affected_original_atom_indices": [
+        0,
+        1
+      ],
+      "attachment_atom_indices": [
+        1
+      ],
+      "candidate_id": "mol_001_edit_0010",
+      "edit_site_key": "att=1|removed=0|old=C[*:1]",
+      "inserted_atom_indices": [
+        6,
+        7,
+        8
+      ],
+      "metadata_recovery_method": "crem_rerun_atom_props",
+      "new_fragment": "CNC[*:1]",
+      "old_fragment": "C[*:1]",
+      "removed_atom_indices": [
+        0
+      ]
+    }
+  ],
+  "total_records": 413
+}

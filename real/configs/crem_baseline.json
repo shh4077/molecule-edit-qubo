@@ -1,0 +1,23 @@
+{
+  "db_path": "before/databases/crem/chembl33_sa2_f5.db",
+  "source_database": "chembl33_sa2_f5",
+  "radius": 3,
+  "min_freq": 10,
+  "max_replacements": 200,
+  "seed": 42,
+  "scaffold_protection": true,
+  "min_size": 0,
+  "max_size": 10,
+  "min_rel_size": 0,
+  "max_rel_size": 1,
+  "min_inc": -2,
+  "max_inc": 2,
+  "replace_cycles": "no",
+  "symmetry_fixes": false,
+  "ncores": 1,
+  "allowed_elements": ["C", "N", "O", "S", "P", "F", "Cl", "Br", "I"],
+  "min_heavy_atom_delta": -5,
+  "max_heavy_atom_delta": 5,
+  "fingerprint_radius": 2,
+  "fingerprint_nbits": 2048
+}
