@@ -1,0 +1,25 @@
+{
+  "checks": {
+    "configuration_binding": true,
+    "full_regression": true,
+    "manifest_checksum": true,
+    "manifest_layout": true,
+    "phase_b_approved": true,
+    "protected_v1_unchanged": true,
+    "related_regression": true,
+    "residual_focused": true,
+    "site_full": true,
+    "site_slot_mismatch_zero": true,
+    "source_binding": true,
+    "strict_state_space": true,
+    "v1_codebook_binding": true,
+    "v1_manifest_binding": true,
+    "v1_v2_compatibility": true
+  },
+  "codec_v2_manifest_path": "/Users/hyunho/projects/molecule-edit/latent-edit-fm-qubo/reports/chembl_observed_mmp_v1/chembl_versioned_codec_v2_control_v1/codec_v2_manifest.json",
+  "codec_v2_manifest_sha256": "c1a7e419a6e7dfd0a9130f6c86a24d59c9811a36ade03db76efc8912635f10eb",
+  "configuration_path": "/Users/hyunho/projects/molecule-edit/latent-edit-fm-qubo/configs/chembl_observed_mmp_v1/chembl_versioned_codec_v2_control_v1.yaml",
+  "configuration_sha256": "40638d0bfe3d61b659b29904011325f5c197cf39b6d37bb64ef2734eee1aa2cb",
+  "protected_artifact_mutation_count": 0,
+  "status": "PASSED"
+}

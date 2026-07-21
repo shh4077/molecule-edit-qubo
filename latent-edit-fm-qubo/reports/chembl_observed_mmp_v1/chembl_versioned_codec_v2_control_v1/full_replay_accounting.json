@@ -1,4 +1,40 @@
 {
-  "reason": "USER_APPROVAL_REQUIRED_TARGET_SELECTOR_3_BITS_OR_MORE",
-  "status": "NOT_RUN_PREREQUISITE_FAILED"
+  "accounted_rows": 492028,
+  "in_domain_rows": 464309,
+  "multi_label_out_of_domain_rows": 2,
+  "out_of_domain_rows": 27719,
+  "primary_reason_counts": {
+    "INSERT_OOV_15BIT": 27625,
+    "RESIDUAL_SCOPE_EXCLUDED": 94
+  },
+  "silent_drop_count": 0,
+  "source_rows": 492028,
+  "split_audit": {
+    "assignment_audit": {
+      "component_splitting_allowed": false,
+      "deterministic_rerun_exact": true,
+      "fixed_grouped_ranking_component_count": 3465,
+      "hash_extended_component_count": 31115,
+      "ratios": [
+        0.8,
+        0.1,
+        0.1
+      ],
+      "seed": 20260720,
+      "total_component_count": 34580
+    },
+    "counts": {
+      "test": 50340,
+      "train": 398200,
+      "validation": 43488
+    },
+    "leakage": {
+      "parent_split_leakage_count": 0,
+      "product_split_leakage_count": 0,
+      "reverse_pair_split_leakage_count": 0
+    },
+    "ordered_record_split_checksum": "38031e0e0d93d57d5e49970bb6897632b1bd416107f9cfe7a99f1bc212651891"
+  },
+  "status": "PASSED",
+  "unexpected_failure_rows": 0
 }

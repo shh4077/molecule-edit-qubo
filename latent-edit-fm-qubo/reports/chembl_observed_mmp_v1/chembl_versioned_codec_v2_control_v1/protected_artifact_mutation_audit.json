@@ -1,8 +1,7 @@
 {
   "after_artifact_count": 123,
   "before_artifact_count": 123,
-  "created_protected_paths": [],
-  "deleted_protected_paths": [],
+  "missing_protected_paths": [],
   "mutated_protected_paths": [],
   "mutation_count": 0,
   "status": "PASSED"

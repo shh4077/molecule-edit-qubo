@@ -1,0 +1,21 @@
+{
+  "evidence_sha256": {
+    "full_regression_results.json": "7a47c62b9651bc528caff69d79d8513575c8744ee53dfabd216a69008089eb76",
+    "full_replay_metrics.json": "67079fc5d17e004391166276444e0f8dcb4b9f01db04ae504e09d6c19b6d4096",
+    "protected_artifact_mutation_audit.json": "f3baa6f34d08209168df222ef7315f1c2d5d3ade559d409f2e8e1ad50ef63686",
+    "related_regression_results.json": "daf18f8e7ee7bbf271edd751dd02f713fc06ac6952acd33c046e34dc06444c1a",
+    "residual_v2_focused_results.json": "65f9f6a4b1ffcff7655a325d85da889cf6df526f0fcd9bf70d427df9de966537",
+    "site_full_invariance_results.json": "c0edc703860de0e5fb12dc1569f9b19eb26f92dc6153db8f332077822da56e05",
+    "site_known_case_results.json": "f33b74f0a897562865a1dc1d644fe1adc374293e050e6e2b566811783a74f763",
+    "v1_v2_compatibility_summary.json": "10c1195c16ab9b66a74db5c7ef1e5b805c6dcefb4f84cbfc5241c5b9c9644396"
+  },
+  "final_decision_sha256": "6bc1a60342b8fbdcea1653cf053e2fc36ac3ecbb5ee118af8fe8954acb9f8fd7",
+  "final_summary_sha256": "c2a3caee215887c2766d6bb5ea4ffd2f2a7f51448c2e28f1020d057964c9a038",
+  "full_replay_executed_by_this_script": false,
+  "model_generation_executed_by_this_script": false,
+  "operation": "REPORT_FINALIZATION_ONLY",
+  "ready": true,
+  "regression_executed_by_this_script": false,
+  "timestamp_utc": "2026-07-21T06:23:11.420525+00:00",
+  "training_executed_by_this_script": false
+}

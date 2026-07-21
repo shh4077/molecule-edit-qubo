@@ -1,29 +1,63 @@
 {
-  "aliases": 0,
-  "collisions": 0,
-  "invalid_residual_states_by_target_class_count": {
-    "1": 29,
-    "2": 27,
-    "3": 25,
-    "4": 23,
-    "5": 21,
-    "6": 19
-  },
+  "accepted_state_observations": 49,
+  "contexts": [
+    {
+      "binary_states": 32,
+      "expected_valid_states": 1,
+      "invalid_states": 31,
+      "target_class_count": 0,
+      "valid_states": 1
+    },
+    {
+      "binary_states": 32,
+      "expected_valid_states": 3,
+      "invalid_states": 29,
+      "target_class_count": 1,
+      "valid_states": 3
+    },
+    {
+      "binary_states": 32,
+      "expected_valid_states": 5,
+      "invalid_states": 27,
+      "target_class_count": 2,
+      "valid_states": 5
+    },
+    {
+      "binary_states": 32,
+      "expected_valid_states": 7,
+      "invalid_states": 25,
+      "target_class_count": 3,
+      "valid_states": 7
+    },
+    {
+      "binary_states": 32,
+      "expected_valid_states": 9,
+      "invalid_states": 23,
+      "target_class_count": 4,
+      "valid_states": 9
+    },
+    {
+      "binary_states": 32,
+      "expected_valid_states": 11,
+      "invalid_states": 21,
+      "target_class_count": 5,
+      "valid_states": 11
+    },
+    {
+      "binary_states": 32,
+      "expected_valid_states": 13,
+      "invalid_states": 19,
+      "target_class_count": 6,
+      "valid_states": 13
+    }
+  ],
   "invalid_state_projection": false,
-  "maximum_context_invalid_residual_states": 19,
-  "maximum_context_valid_residual_states": 13,
-  "maximum_observed_target_class_count": 6,
-  "parent_conditional_valid_state_count": "PENDING_FULL_REPLAY",
+  "nearest_target_fallback": false,
+  "none_fallback": false,
   "residual_block_binary_states": 32,
-  "status": "PARTIAL_PARENT_CONDITIONAL_PENDING_FULL_REPLAY",
-  "total_binary_states": 134217728,
+  "status": "PASSED",
+  "target_zero_fallback": false,
   "total_bits": 27,
-  "valid_residual_states_by_target_class_count": {
-    "1": 3,
-    "2": 5,
-    "3": 7,
-    "4": 9,
-    "5": 11,
-    "6": 13
-  }
+  "unexpected_accept_count": 0,
+  "unexpected_reject_count": 0
 }

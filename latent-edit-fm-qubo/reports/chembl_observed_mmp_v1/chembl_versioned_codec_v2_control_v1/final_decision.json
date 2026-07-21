@@ -1,20 +1,130 @@
 {
-  "CODEC_V2_IMPLEMENTATION_STATUS": "NOT_RUN_PREREQUISITE_FAILED",
-  "FULL_REGRESSION_STATUS": "NOT_RUN_PREREQUISITE_FAILED",
-  "FULL_REPLAY_STATUS": "NOT_RUN_PREREQUISITE_FAILED",
-  "MAXIMUM_DISTINCT_TARGET_CLASS_COUNT": 6,
-  "MAXIMUM_RAW_TARGET_COUNT": 6,
-  "NEXT_ACTION": "REVIEW_TARGET_MULTIPLICITY_CAPACITY",
+  "CODEC_V2_IMPLEMENTATION_STATUS": "PASSED",
+  "CODEC_V2_LAYOUT": "SITE7_INSERT15_RESIDUAL_TARGET3_RESIDUAL_ACTION2_TOTAL27",
+  "CODEC_V2_TOTAL_BITS": 27,
+  "FAILED_FINALIZATION_CHECKS": [],
+  "FINALIZATION_CHECKS": [
+    {
+      "detail": "status=PASSED",
+      "name": "residual_status",
+      "status": "PASSED"
+    },
+    {
+      "detail": "3252/3252",
+      "name": "residual_semantic_roundtrip",
+      "status": "PASSED"
+    },
+    {
+      "detail": "3252/3252",
+      "name": "residual_application_reload",
+      "status": "PASSED"
+    },
+    {
+      "detail": "52/52",
+      "name": "residual_historical_52",
+      "status": "PASSED"
+    },
+    {
+      "detail": "2/2",
+      "name": "residual_remote_targets",
+      "status": "PASSED"
+    },
+    {
+      "detail": "invalid=0, fallback=0, unexpected=0",
+      "name": "residual_invalid_and_fallback_zero",
+      "status": "PASSED"
+    },
+    {
+      "detail": "accounted=464261, product_mismatch=0, semantic_mutation=0, unexpected=0",
+      "name": "v1_v2_compatibility",
+      "status": "PASSED"
+    },
+    {
+      "detail": "exact=52/52, slot=52/52",
+      "name": "site_known_cases",
+      "status": "PASSED"
+    },
+    {
+      "detail": "parents=129295, failure=0, semantic_slot_mismatch=0, raw_equivalent_permutations=4",
+      "name": "site_full_invariance",
+      "status": "PASSED"
+    },
+    {
+      "detail": "passed=155, failed=0",
+      "name": "related_regression",
+      "status": "PASSED"
+    },
+    {
+      "detail": "passed=727, failed=0",
+      "name": "full_regression",
+      "status": "PASSED"
+    },
+    {
+      "detail": "before=123, after=123, mutation=0",
+      "name": "protected_v1_artifacts",
+      "status": "PASSED"
+    },
+    {
+      "detail": "status=PASSED",
+      "name": "full_replay_status",
+      "status": "PASSED"
+    },
+    {
+      "detail": "execution_count=1",
+      "name": "full_replay_single_execution",
+      "status": "PASSED"
+    },
+    {
+      "detail": "source=492028, in_domain=464309, out_of_domain=27719",
+      "name": "full_replay_accounting",
+      "status": "PASSED"
+    },
+    {
+      "detail": "mismatch=0, unexpected=0, silent_drop=0",
+      "name": "full_replay_exactness",
+      "status": "PASSED"
+    },
+    {
+      "detail": "label/evaluation=True, decode/application=False",
+      "name": "no_target_leakage_in_decode",
+      "status": "PASSED"
+    },
+    {
+      "detail": "model_generation_claimed=False",
+      "name": "no_model_generation_claim",
+      "status": "PASSED"
+    }
+  ],
+  "FINALIZATION_TIMESTAMP_UTC": "2026-07-21T06:23:11.420525+00:00",
+  "FULL_REGRESSION_FAILED": 0,
+  "FULL_REGRESSION_PASSED": 727,
+  "FULL_REGRESSION_STATUS": "PASSED",
+  "FULL_REPLAY_EXECUTION_COUNT": 1,
+  "FULL_REPLAY_STATUS": "PASSED",
+  "HISTORICAL_RESIDUAL_52_EXACT": 52,
+  "IN_DOMAIN_ROWS": 464309,
+  "MISMATCH_ROW_COUNT": 0,
+  "NEXT_ACTION": "BEGIN_CONTROLLED_PROPERTY_AWARE_BINARY_AUTOENCODER_FEASIBILITY",
+  "OUT_OF_DOMAIN_ROWS": 27719,
   "PHASE_A_AUDIT_STATUS": "PASSED",
-  "PREFLIGHT_STATUS": "PASSED",
   "PROTECTED_V1_ARTIFACT_MUTATION_COUNT": 0,
   "PROTECTED_V1_ARTIFACT_STATUS": "PASSED",
   "READY_FOR_24BIT_FM_DATASET": "NO",
-  "READY_FOR_VERSIONED_CODEC_V2_LATENT_DATASET": "NO",
-  "READY_TO_IMPLEMENT_VERSIONED_CODEC_V2": "NO",
-  "RELATED_REGRESSION_STATUS": "NOT_RUN_PREREQUISITE_FAILED",
-  "REMOTE_TARGET_MAXIMUM_DISTANCE": 3,
+  "READY_FOR_VERSIONED_CODEC_V2_LATENT_DATASET": "YES",
+  "READY_TO_IMPLEMENT_VERSIONED_CODEC_V2": "YES",
+  "RELATED_REGRESSION_FAILED": 0,
+  "RELATED_REGRESSION_PASSED": 155,
+  "RELATED_REGRESSION_STATUS": "PASSED",
   "REQUIRED_TARGET_BITS": 3,
+  "RESIDUAL_FULL_27BIT_IN_DOMAIN_ROWS": 2703,
+  "RESIDUAL_INSERT_OOV_FOCUSED_EVIDENCE_ROWS": 549,
   "RESIDUAL_TARGET_AUDITED_ROWS": 3252,
-  "SITE_PATCH_STATUS": "NOT_RUN_PREREQUISITE_FAILED"
+  "RESIDUAL_V2_STATUS": "PASSED",
+  "SILENT_DROP_COUNT": 0,
+  "SITE_FULL_PARENT_COUNT": 129295,
+  "SITE_PATCH_STATUS": "PASSED",
+  "SITE_RAW_EQUIVALENT_ORBIT_PERMUTATION_COUNT": 4,
+  "SOURCE_ROWS": 492028,
+  "UNEXPECTED_FAILURE_ROWS": 0,
+  "V1_V2_COMPATIBILITY_STATUS": "PASSED"
 }

@@ -1,4 +1,78 @@
 {
-  "reason": "USER_APPROVAL_REQUIRED_TARGET_SELECTOR_3_BITS_OR_MORE",
-  "status": "NOT_RUN_PREREQUISITE_FAILED"
+  "elapsed_seconds": 1688.5831002919986,
+  "exact_metrics": {
+    "bit_roundtrip_exact": {
+      "count": 464309,
+      "rate": 1.0,
+      "rows": 464309
+    },
+    "canonical_reload_exact": {
+      "count": 464309,
+      "rate": 1.0,
+      "rows": 464309
+    },
+    "connectivity_exact": {
+      "count": 464309,
+      "rate": 1.0,
+      "rows": 464309
+    },
+    "insert_exact": {
+      "count": 464309,
+      "rate": 1.0,
+      "rows": 464309
+    },
+    "residual_action_exact": {
+      "count": 464309,
+      "rate": 1.0,
+      "rows": 464309
+    },
+    "residual_target_exact": {
+      "count": 464309,
+      "rate": 1.0,
+      "rows": 464309
+    },
+    "script_exact": {
+      "count": 464309,
+      "rate": 1.0,
+      "rows": 464309
+    },
+    "site_exact": {
+      "count": 464309,
+      "rate": 1.0,
+      "rows": 464309
+    },
+    "strict_isomeric_product_exact": {
+      "count": 464309,
+      "rate": 1.0,
+      "rows": 464309
+    },
+    "target_class_count_exact": {
+      "count": 464309,
+      "rate": 1.0,
+      "rows": 464309
+    }
+  },
+  "full_replay_execution_count": 1,
+  "historical_residual_failure_52_exact_evidence_count": 52,
+  "in_domain_rows": 464309,
+  "mismatch_row_count": 0,
+  "model_generation_claimed": false,
+  "out_of_domain_rows": 27719,
+  "residual_applicable_total_evidence": 3252,
+  "residual_full_27bit_in_domain_count": 2703,
+  "residual_insert_oov_focused_evidence_count": 549,
+  "silent_drop_count": 0,
+  "source_rows": 492028,
+  "status": "PASSED",
+  "target_class_count_distribution_in_domain": {
+    "0": 461606,
+    "1": 2357,
+    "2": 329,
+    "3": 9,
+    "4": 3,
+    "5": 5
+  },
+  "target_used_by_decode_or_application": false,
+  "target_used_for_selector_label_construction_and_evaluation": true,
+  "unexpected_failure_rows": 0
 }

@@ -1,4 +1,12 @@
 {
-  "reason": "USER_APPROVAL_REQUIRED_TARGET_SELECTOR_3_BITS_OR_MORE",
-  "status": "NOT_RUN_PREREQUISITE_FAILED"
+  "historical_v1_in_domain_replayed_count": 464261,
+  "historical_v1_in_domain_rows": 464261,
+  "historical_v1_product_exact_count": 464261,
+  "historical_v1_product_mismatch_count": 0,
+  "in_domain_gain": 48,
+  "newly_lost_historical_v1_rows": 0,
+  "recovered_historical_residual_failure_product_exact_count": 48,
+  "recovered_historical_residual_failure_rows": 48,
+  "status": "PASSED",
+  "v2_in_domain_rows": 464309
 }

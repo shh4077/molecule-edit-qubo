@@ -1,0 +1,4 @@
+split,source_rows,in_domain_rows,out_of_domain_rows,unexpected_failure_rows,site_exact,insert_exact,residual_action_exact,residual_target_exact,target_class_count_exact,script_exact,connectivity_exact,strict_isomeric_product_exact,canonical_reload_exact,bit_roundtrip_exact
+train,398200,397155,1045,0,397155,397155,397155,397155,397155,397155,397155,397155,397155,397155
+validation,43488,32180,11308,0,32180,32180,32180,32180,32180,32180,32180,32180,32180,32180
+test,50340,34974,15366,0,34974,34974,34974,34974,34974,34974,34974,34974,34974,34974

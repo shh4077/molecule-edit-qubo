@@ -1,0 +1,18 @@
+{
+  "codec_v2_manifest_sha256": "c1a7e419a6e7dfd0a9130f6c86a24d59c9811a36ade03db76efc8912635f10eb",
+  "completed_at_utc": "2026-07-21T06:13:21.021534+00:00",
+  "elapsed_seconds": 1688.5831002919986,
+  "in_domain_rows": 464309,
+  "out_of_domain_rows": 27719,
+  "rerun_allowed": false,
+  "result_checksum": "67079fc5d17e004391166276444e0f8dcb4b9f01db04ae504e09d6c19b6d4096",
+  "result_status": "PASSED",
+  "run_ordinal": 1,
+  "schema_version": "chembl_solver_codec_v2.full_replay_run_marker.v1",
+  "source_path": "/Users/hyunho/projects/molecule-edit/latent-edit-fm-qubo/data/chembl_observed_mmp_v1/intermediate_250k/replay_valid_edits_250k.parquet",
+  "source_rows": 492028,
+  "source_sha256": "552b57a720bb240b9f449bac7bf8b2c0da57f4b8acb464265fa4837e84b6f507",
+  "started_at_utc": "2026-07-21T05:45:12.355235+00:00",
+  "status": "COMPLETED",
+  "unexpected_failure_rows": 0
+}

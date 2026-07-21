@@ -1232,9 +1232,5 @@
       "size_bytes": 24792
     }
   ],
-  "created_at_utc": "2026-07-21T03:14:12.250360+00:00",
-  "policy": "existing v1 production, reports, data, and blocker evidence are immutable",
-  "project_root": "/Users/hyunho/projects/molecule-edit/latent-edit-fm-qubo",
-  "schema_version": "chembl_versioned_codec_v2_control_v1.protected_artifacts.v1",
-  "total_size_bytes": 348524088
+  "schema_version": "chembl_versioned_codec_v2_control_v1.protected_artifacts.v1"
 }
