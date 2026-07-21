@@ -1,0 +1,24 @@
+{
+  "candidate_scope": "all applicable E/Z double bonds in deterministic base edit product",
+  "class_order": "minimum stable target key per product class",
+  "equivalent_class_rule": "same strict canonical/isomeric product",
+  "fallback": false,
+  "forbidden_identity_inputs": [
+    "rdkit_atom_index",
+    "rdkit_bond_index",
+    "smiles_traversal_order",
+    "atom_map_number",
+    "source_row_order"
+  ],
+  "path": "/Users/hyunho/projects/molecule-edit/latent-edit-fm-qubo/src/latent_edit/codec/chembl_solver_codec_v2_target_ordering.py",
+  "schema_version": "chembl_solver_codec_v2.target_ordering.v1",
+  "sha256": "b61ee68b2fcab5e853f43e60bf3a499732741bedeab2b0ca5d19431e2e79d8fa",
+  "status": "ACTIVE_FOR_RESIDUAL_FOCUSED",
+  "target_key_fields": [
+    "attachment_relative_graph_distance",
+    "endpoint_descriptors",
+    "target_bond_descriptor",
+    "attachment_bond_descriptor",
+    "canonical_site_relative_graph_signature"
+  ]
+}

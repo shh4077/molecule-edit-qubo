@@ -1,0 +1,14 @@
+{
+  "atom_renumber_exact_count": 3252,
+  "atom_renumber_row_trial_count": 65040,
+  "atom_renumber_trials_per_row": 20,
+  "canonical_reload_exact_count": 3252,
+  "focused_selector_order_exact_count": 3252,
+  "maximum_candidate_distance": 18,
+  "maximum_ground_truth_distance": 3,
+  "phase_a_evidence": "residual_target_audit_rows.csv",
+  "residual_row_count": 3252,
+  "status": "PASSED",
+  "target_alias_count_after_equivalent_class_collapse": 0,
+  "target_collision_count": 0
+}

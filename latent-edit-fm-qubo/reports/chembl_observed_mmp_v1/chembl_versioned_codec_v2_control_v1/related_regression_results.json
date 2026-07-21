@@ -1,0 +1,627 @@
+{
+  "failed": 0,
+  "passed": 155,
+  "results": [
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_blocker_repair.py::test_001_residual_mapping_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_blocker_repair.py::test_002_reserved_state_rejected"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_blocker_repair.py::test_003_ambiguous_residual_is_r2"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_blocker_repair.py::test_004_remote_residual_is_r2"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_blocker_repair.py::test_005_symmetry_rank_instability_is_s2"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_blocker_repair.py::test_006_rooted_serialization_instability_is_s8"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_blocker_repair.py::test_007_prerequisite_passed"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_blocker_repair.py::test_008_residual_accounting_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_blocker_repair.py::test_009_residual_total_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_blocker_repair.py::test_010_residual_failure_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_blocker_repair.py::test_011_residual_unexpected_zero"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_blocker_repair.py::test_012_residual_silent_drop_zero"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_blocker_repair.py::test_013_residual_semantic_roundtrip_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_blocker_repair.py::test_014_residual_application_failure_preserved"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_blocker_repair.py::test_015_residual_categories_complete"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_blocker_repair.py::test_016_site_failure_count_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_blocker_repair.py::test_017_site_failure_parents_unique"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_blocker_repair.py::test_018_site_category_counts_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_blocker_repair.py::test_019_site_candidate_count_mismatch_zero"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_blocker_repair.py::test_020_site_signature_collision_zero"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_blocker_repair.py::test_021_site_contract_change_is_blocking"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_blocker_repair.py::test_022_command_semantics_not_changed"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_blocker_repair.py::test_023_full_replay_not_run"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_blocker_repair.py::test_024_ready_remains_no"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_blocker_repair.py::test_025_next_action_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_blocker_repair.py::test_026_site_transport_known_cases_pass"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_blocker_repair.py::test_027_site_transport_preserves_all_known_keys"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_001_previous_decision_readable"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_002_previous_decision_ready"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_003_previous_next_step_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_004_draft_codebook_checksum_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_005_draft_layout_readable"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_006_protected_checksum_generated"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_007_production_row_count"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_008_unique_identity_count"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_009_unique_integer_count"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_010_integer_range_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_011_unique_bitstrings"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_012_bitstrings_length_15"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_013_bitstrings_binary_only"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_014_code_collision_zero"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_015_alias_zero"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_016_missing_code_zero"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_017_unused_code_zero"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_018_draft_to_production_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_019_production_file_checksum"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_020_production_semantic_checksum"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_021_mapping_checksum_preserved"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_022_codebook_codec_version"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_023_codebook_immutable_manifest"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_024_total_length_24"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_025_site_slice_length_7"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_026_insert_slice_length_15"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_027_residual_slice_length_2"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_028_offsets_non_overlapping"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_029_serialization_roundtrip"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_030_bit_order_integer_relation"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_031_bit_order_manifest_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_032_manifest_layout_validation"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_033_manifest_checksum_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_034_site_onehot_encode"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_035_site_onehot_decode"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_036_site_all_zero_reject"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_037_site_multiple_active_reject"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_038_site_nonbinary_reject"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_039_site_padding_slot_reject"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_040_site_target_not_found"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_041_site_full_control_parent_count"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_042_site_candidate_max_7"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_043_site_ordering_invariance"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_044_insert_all_codes_decode"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_045_insert_all_identities_encode"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_046_insert_encode_decode_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_047_insert_decode_encode_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_048_insert_oov_reject"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_049_insert_nonbinary_reject"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_050_insert_length_reject"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_051_none_residual_roundtrip"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_052_set_e_residual_roundtrip"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_053_set_z_residual_roundtrip"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_054_reserved_10_reject"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_055_set_r_scope_reject"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_056_set_s_scope_reject"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_057_multi_action_reject"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_058_no_silent_none_fallback"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_059_full_encode_24_bits"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_060_full_decode"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_061_full_bit_roundtrip"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_062_invalid_length_23_reject"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_063_invalid_length_25_reject"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_064_wrong_codec_version_reject"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_065_wrong_codebook_checksum_reject"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_066_wrong_site_contract_reject"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_067_wrong_residual_contract_reject"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_068_full_source_accounting"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_069_no_unexpected_failure"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_070_script_exact_in_domain"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_071_product_connectivity_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_072_product_isomeric_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_073_canonical_reload_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_074_oov_explicitly_classified"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_075_scope_excluded_explicitly_classified"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_076_no_silent_row_drop"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_077_site_dependency_response"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_078_insert_dependency_response"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_079_residual_dependency_response"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_080_component_leakage_zero"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_081_reserved_residual_rejection_control"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_082_semantic_recombination_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_083_recombination_accounted"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_084_recombination_no_synthesizability_claim"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_085_version_binding_passed"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_086_checksum_binding_passed"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_087_deterministic_repeat_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_088_prefix_migration_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_089_prefix_zero_collision_zero"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_090_prefix_one_disjoint"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_091_reverse_migration_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_092_site_perturbation_preserves_other_blocks"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_093_insert_perturbation_preserves_other_blocks"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_094_residual_perturbation_preserves_other_blocks"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_095_no_model_training"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_096_no_qubo_or_solver"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_097_corrupted_codebook_version_reject"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_098_candidate_count_overflow_reject"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_099_ez_not_applicable_is_explicit"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_100_bit_order_mismatch_reject"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_versioned_codec_v2_control.py::test_phase_b_report_001_residual_focused_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_versioned_codec_v2_control.py::test_phase_b_report_002_v1_conversion_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_versioned_codec_v2_control.py::test_phase_b_report_003_site_semantic_invariance_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_versioned_codec_v2_control.py::test_phase_b_report_004_manifest_is_bound_and_27_bit"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_versioned_codec_v2_control.py::test_phase_b_report_005_full_replay_marker_is_single_run"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_versioned_codec_v2_control.py::test_phase_b_unit_001_layout_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_versioned_codec_v2_control.py::test_phase_b_unit_002_action_mapping_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_versioned_codec_v2_control.py::test_phase_b_unit_003_parse_27_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_versioned_codec_v2_control.py::test_phase_b_unit_004_none_zero_canonical"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_versioned_codec_v2_control.py::test_phase_b_unit_005_none_nonzero_rejected"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_versioned_codec_v2_control.py::test_phase_b_unit_006_ez_range_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_versioned_codec_v2_control.py::test_phase_b_unit_007_out_of_range_rejected"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_versioned_codec_v2_control.py::test_phase_b_unit_008_reserved_rejected_for_every_target"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_versioned_codec_v2_control.py::test_phase_b_unit_009_inapplicable_target_rejected"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_versioned_codec_v2_control.py::test_report_001_prerequisite_passed"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_versioned_codec_v2_control.py::test_report_002_phase_a_accounting_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_versioned_codec_v2_control.py::test_report_003_phase_a_unexpected_zero"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_versioned_codec_v2_control.py::test_report_004_ground_truth_targets_identified"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_versioned_codec_v2_control.py::test_report_005_target_identity_invariant"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_versioned_codec_v2_control.py::test_report_006_target_collision_alias_zero"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_versioned_codec_v2_control.py::test_report_007_capacity_matches_distribution"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_versioned_codec_v2_control.py::test_report_008_v1_protected"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_versioned_codec_v2_control.py::test_report_009_full_replay_not_run_before_gates"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_versioned_codec_v2_control.py::test_report_010_historical_v1_gate_preserved"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_versioned_codec_v2_control.py::test_unit_001_required_target_bits"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_versioned_codec_v2_control.py::test_unit_002_target_key_renumber_invariant"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_versioned_codec_v2_control.py::test_unit_003_target_key_excludes_map_numbers"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_versioned_codec_v2_control.py::test_unit_004_strict_reload_exact"
+    }
+  ],
+  "runner": "fixture-free manual discovery because pytest is unavailable"
+}

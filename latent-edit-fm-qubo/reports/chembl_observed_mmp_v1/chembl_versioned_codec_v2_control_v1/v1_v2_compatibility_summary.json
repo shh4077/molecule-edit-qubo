@@ -1,0 +1,19 @@
+{
+  "accounted_rows": 464261,
+  "canonical_bit_upconversion_exact_count": 464261,
+  "historical_v1_product_exact_evidence": "/Users/hyunho/projects/molecule-edit/latent-edit-fm-qubo/reports/chembl_observed_mmp_v1/chembl_24bit_solver_codec_control_v1/product_replay_metrics.json",
+  "historical_v1_representable_rows": 464261,
+  "ordered_record_id_sha256": "ded6fc7f173f4836414c815ded176dc3043dd82846380180e0d59c1d2a0f7df2",
+  "residual_v2_product_exact_evidence": "/Users/hyunho/projects/molecule-edit/latent-edit-fm-qubo/reports/chembl_observed_mmp_v1/chembl_versioned_codec_v2_control_v1/residual_v2_focused_results.json",
+  "status": "PASSED",
+  "unexpected_count": 0,
+  "v1_command_semantics_mutation_count": 0,
+  "v1_ez_rows": 2655,
+  "v1_insert_id_preservation_count": 464261,
+  "v1_none_rows": 461606,
+  "v1_product_exact_preservation_count": 464261,
+  "v1_product_mismatch_count": 0,
+  "v1_residual_action_preservation_count": 464261,
+  "v1_site_slot_preservation_count": 464261,
+  "v2_encoded_bit_matrix_sha256": "f10093d473b94ea27a3ad0d7ecd7301caf953681d6cdb3571af83786e695d298"
+}

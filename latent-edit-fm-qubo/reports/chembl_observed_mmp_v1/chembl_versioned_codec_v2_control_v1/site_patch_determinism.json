@@ -1,0 +1,12 @@
+{
+  "algorithm": "complete frozen v1 chemical-key orbit across graph-isomorphic transport to one canonical parent",
+  "atom_index_tie_break": false,
+  "bond_index_tie_break": false,
+  "equivalent_orbit_policy": "raw candidate permutations inside one chemical-key orbit are one semantic site class",
+  "deterministic_parent_ordering_checksum": "43706297e8be5504cb70d493d100cf3df9256ffb0d36e84ca0763976e0fd08df",
+  "known_random_renumber_failures": 0,
+  "known_random_renumber_trials": 1040,
+  "new_chemical_key_field": false,
+  "status": "PASSED",
+  "v1_source_modified": false
+}

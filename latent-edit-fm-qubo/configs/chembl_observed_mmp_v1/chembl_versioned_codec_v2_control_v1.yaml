@@ -1,0 +1,47 @@
+experiment_name: chembl_versioned_codec_v2_control_v1
+seed: 20260721
+
+inputs:
+  v1_report_root: reports/chembl_observed_mmp_v1/chembl_24bit_solver_codec_control_v1
+  blocker_report_root: reports/chembl_observed_mmp_v1/chembl_24bit_solver_codec_blocker_repair_v1
+  v1_config: configs/chembl_observed_mmp_v1/chembl_24bit_solver_codec_control_v1.yaml
+  blocker_config: configs/chembl_observed_mmp_v1/chembl_24bit_solver_codec_blocker_repair_v1.yaml
+  production_root: configs/chembl_observed_mmp_v1/chembl_solver_24bit_v1
+  replay_valid_source: data/chembl_observed_mmp_v1/intermediate_250k/replay_valid_edits_250k.parquet
+  component_table: data/chembl_observed_mmp_v1/ae_readiness_v1/cache/compositional_components_250k.parquet
+  molecule_nodes: data/chembl_observed_mmp_v1/intermediate_250k/mmp_nodes_250k.parquet
+  grouped_split_manifest: reports/chembl_observed_mmp_v1/chembl_19bit_grouped_ranking_fm_control_v1/grouped_split_manifest.json
+
+expected:
+  source_rows: 492028
+  unique_parents: 129295
+  residual_applicable_rows: 3252
+  historical_residual_failures: 52
+  historical_ambiguous_failures: 51
+  historical_remote_failures: 1
+  historical_v1_in_domain: 464261
+  historical_v1_out_of_domain: 27767
+
+phase_a:
+  random_atom_renumber_trials: 20
+  stop_for_user_approval_at_target_bits: 3
+  candidate_scope: all_applicable_product_double_bonds
+  equivalent_class_rule: canonical_isomeric_product_exact
+  direct_attachment_adjacent_distance: 0
+
+output_root: reports/chembl_observed_mmp_v1/chembl_versioned_codec_v2_control_v1
+
+policy:
+  v1_artifacts_immutable: true
+  existing_reports_immutable: true
+  source_data_immutable: true
+  allow_v1_semantics_change: false
+  allow_row_exclusion: false
+  allow_silent_fallback: false
+  implement_phase_b_only_after_phase_a_pass: true
+  run_full_replay_once_only: true
+  train_model: false
+  generate_latent_dataset: false
+  generate_fm_dataset: false
+  generate_qubo: false
+  run_solver: false

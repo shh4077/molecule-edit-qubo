@@ -1,0 +1,2915 @@
+{
+  "failed": 0,
+  "passed": 727,
+  "results": [
+    {
+      "status": "passed",
+      "test": "test_ae_bit_capacity.py::test_capacity_overflow_is_context_conditioned"
+    },
+    {
+      "status": "passed",
+      "test": "test_ae_candidate_manifests.py::test_candidate_selection_is_deterministic_and_unique"
+    },
+    {
+      "status": "passed",
+      "test": "test_ae_candidate_manifests.py::test_tiny_sets_preserve_same_and_multi_parent_contracts"
+    },
+    {
+      "status": "passed",
+      "test": "test_ae_split_no_leakage.py::test_pair_group_safe_has_no_pair_leakage"
+    },
+    {
+      "status": "passed",
+      "test": "test_ae_split_no_leakage.py::test_strict_molecule_disjoint_has_no_molecule_leakage"
+    },
+    {
+      "status": "passed",
+      "test": "test_apply_edit.py::test_deterministic_edit_application"
+    },
+    {
+      "status": "passed",
+      "test": "test_apply_edit.py::test_multi_atom_removed_fragment_can_be_single_cut"
+    },
+    {
+      "status": "passed",
+      "test": "test_apply_edit.py::test_multi_cut_removed_fragment_is_rejected"
+    },
+    {
+      "status": "passed",
+      "test": "test_attachment_equivalence.py::test_aromatic_equivalent_sites_are_all_enumerated"
+    },
+    {
+      "status": "passed",
+      "test": "test_attachment_equivalence.py::test_equivalent_and_genuine_product_sets_are_distinguished"
+    },
+    {
+      "status": "passed",
+      "test": "test_attachment_equivalence.py::test_symmetric_equivalent_sites_are_all_enumerated"
+    },
+    {
+      "status": "passed",
+      "test": "test_autoencoder_forward.py::test_autoencoder_forward_shape"
+    },
+    {
+      "status": "passed",
+      "test": "test_binary_bottleneck.py::test_binary_bottleneck_outputs_hard_bits"
+    },
+    {
+      "status": "passed",
+      "test": "test_canonical_stereo_action.py::test_double_bond_e_z_action"
+    },
+    {
+      "status": "passed",
+      "test": "test_canonical_stereo_action.py::test_multiple_tetrahedral_and_double_actions"
+    },
+    {
+      "status": "passed",
+      "test": "test_canonical_stereo_action.py::test_schema_rejects_absolute_or_target_leaking_fields"
+    },
+    {
+      "status": "passed",
+      "test": "test_canonical_stereo_action.py::test_specified_to_unspecified_clear_action"
+    },
+    {
+      "status": "passed",
+      "test": "test_canonical_stereo_action.py::test_tetrahedral_set_and_inversion_action"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_15bit_solver_vocabulary_pruning_control.py::test_01_previous_final_decision_readable"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_15bit_solver_vocabulary_pruning_control.py::test_02_required_previous_statuses_are_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_15bit_solver_vocabulary_pruning_control.py::test_03_source_checksum_is_preserved"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_15bit_solver_vocabulary_pruning_control.py::test_04_split_manifest_checksum_is_preserved"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_15bit_solver_vocabulary_pruning_control.py::test_05_train_identity_count_is_33729"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_15bit_solver_vocabulary_pruning_control.py::test_06_selected_identity_count_is_32768"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_15bit_solver_vocabulary_pruning_control.py::test_07_excluded_identity_count_is_961"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_15bit_solver_vocabulary_pruning_control.py::test_08_selected_plus_excluded_accounting_is_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_15bit_solver_vocabulary_pruning_control.py::test_09_no_duplicate_identity"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_15bit_solver_vocabulary_pruning_control.py::test_10_no_silent_train_row_drop"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_15bit_solver_vocabulary_pruning_control.py::test_11_train_only_frequency_is_used"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_15bit_solver_vocabulary_pruning_control.py::test_12_validation_frequency_column_is_rejected"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_15bit_solver_vocabulary_pruning_control.py::test_13_test_frequency_column_is_rejected"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_15bit_solver_vocabulary_pruning_control.py::test_14_validation_property_use_is_forbidden"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_15bit_solver_vocabulary_pruning_control.py::test_15_test_property_use_is_forbidden"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_15bit_solver_vocabulary_pruning_control.py::test_16_selection_repeat_checksum_is_exact_on_shuffled_input"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_15bit_solver_vocabulary_pruning_control.py::test_17_codebook_has_32768_codes"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_15bit_solver_vocabulary_pruning_control.py::test_18_code_range_is_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_15bit_solver_vocabulary_pruning_control.py::test_19_mapping_collision_count_is_zero"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_15bit_solver_vocabulary_pruning_control.py::test_20_mapping_alias_count_is_zero"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_15bit_solver_vocabulary_pruning_control.py::test_21_mapping_has_no_unused_code"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_15bit_solver_vocabulary_pruning_control.py::test_22_encode_decode_identity_is_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_15bit_solver_vocabulary_pruning_control.py::test_23_decode_encode_code_is_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_15bit_solver_vocabulary_pruning_control.py::test_24_mapping_checksum_is_deterministic"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_15bit_solver_vocabulary_pruning_control.py::test_25_train_row_accounting_is_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_15bit_solver_vocabulary_pruning_control.py::test_26_validation_row_accounting_is_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_15bit_solver_vocabulary_pruning_control.py::test_27_test_row_accounting_is_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_15bit_solver_vocabulary_pruning_control.py::test_28_ranking_group_accounting_is_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_15bit_solver_vocabulary_pruning_control.py::test_29_preferred_group_accounting_is_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_15bit_solver_vocabulary_pruning_control.py::test_30_oov_is_explicitly_reported"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_15bit_solver_vocabulary_pruning_control.py::test_31_descriptor_failures_are_accounted"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_15bit_solver_vocabulary_pruning_control.py::test_32_attachment_environment_accounting_is_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_15bit_solver_vocabulary_pruning_control.py::test_33_transformation_family_accounting_is_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_15bit_solver_vocabulary_pruning_control.py::test_34_property_tail_accounting_is_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_15bit_solver_vocabulary_pruning_control.py::test_35_selected_strategy_has_no_major_class_disappearance"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_15bit_solver_vocabulary_pruning_control.py::test_36_site_length_is_7"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_15bit_solver_vocabulary_pruning_control.py::test_37_insert_length_is_15"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_15bit_solver_vocabulary_pruning_control.py::test_38_residual_length_is_2"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_15bit_solver_vocabulary_pruning_control.py::test_39_total_length_is_24"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_15bit_solver_vocabulary_pruning_control.py::test_40_site_penalty_pair_count_is_21"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_15bit_solver_vocabulary_pruning_control.py::test_41_every_insert_pattern_is_valid"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_15bit_solver_vocabulary_pruning_control.py::test_42_residual_reserved_state_is_preserved"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_15bit_solver_vocabulary_pruning_control.py::test_43_prefix_mapping_is_bijective"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_15bit_solver_vocabulary_pruning_control.py::test_44_prefix_zero_old_code_collision_is_zero"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_15bit_solver_vocabulary_pruning_control.py::test_45_prefix_one_reserved_range_is_disjoint"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_15bit_solver_vocabulary_pruning_control.py::test_46_codec_version_binding_is_present"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_15bit_solver_vocabulary_pruning_control.py::test_47_checkpoint_mismatch_rejection_is_specified"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_15bit_solver_vocabulary_pruning_control.py::test_48_previous_19bit_tests_pass"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_15bit_solver_vocabulary_pruning_control.py::test_49_previous_capacity_ranking_tests_pass"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_15bit_solver_vocabulary_pruning_control.py::test_50_previous_expanded_layout_tests_pass"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_15bit_solver_vocabulary_pruning_control.py::test_51_runner_invokes_full_regression"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_15bit_solver_vocabulary_pruning_control.py::test_52_previous_protected_checksum_mutation_is_zero"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_15bit_solver_vocabulary_pruning_control.py::test_53_mapping_fixture_is_canonical_and_bijective"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_15bit_solver_vocabulary_pruning_control.py::test_54_train_row_coverage_fixture_has_no_silent_drop"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_15bit_solver_vocabulary_pruning_control.py::test_55_qubo_contract_has_no_insert_membership_penalty"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_15bit_solver_vocabulary_pruning_control.py::test_56_layout_manifest_declares_no_implementation_or_solver"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_15bit_solver_vocabulary_pruning_control.py::test_57_config_forbids_all_training_and_solver_actions"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_15bit_solver_vocabulary_pruning_control.py::test_58_selected_strategy_gate_is_passed"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_19bit_grouped_ranking_fm_control.py::test_01_existing_codec_preflight"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_19bit_grouped_ranking_fm_control.py::test_02_controlled_fm_failure_preflight"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_19bit_grouped_ranking_fm_control.py::test_03_full_source_provenance"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_19bit_grouped_ranking_fm_control.py::test_04_full_row_accounting"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_19bit_grouped_ranking_fm_control.py::test_05_site_candidate_count_audit"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_19bit_grouped_ranking_fm_control.py::test_06_site_overflow_taxonomy"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_19bit_grouped_ranking_fm_control.py::test_07_insert_codebook_provenance"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_19bit_grouped_ranking_fm_control.py::test_08_insert_oov_taxonomy"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_19bit_grouped_ranking_fm_control.py::test_09_residual_mapping_audit"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_19bit_grouped_ranking_fm_control.py::test_10_full_representability_classification"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_19bit_grouped_ranking_fm_control.py::test_11_no_silent_row_drop"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_19bit_grouped_ranking_fm_control.py::test_12_parent_identity_deterministic"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_19bit_grouped_ranking_fm_control.py::test_13_structured_edit_duplicate_removal"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_19bit_grouped_ranking_fm_control.py::test_14_ranking_group_eligibility"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_19bit_grouped_ranking_fm_control.py::test_15_preferred_group_eligibility"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_19bit_grouped_ranking_fm_control.py::test_16_site_diverse_eligibility"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_19bit_grouped_ranking_fm_control.py::test_17_insert_diverse_eligibility"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_19bit_grouped_ranking_fm_control.py::test_18_residual_diverse_eligibility"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_19bit_grouped_ranking_fm_control.py::test_19_reverse_mmp_leakage_prevention"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_19bit_grouped_ranking_fm_control.py::test_20_parent_split_leakage_prevention"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_19bit_grouped_ranking_fm_control.py::test_21_molecule_component_leakage_prevention"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_19bit_grouped_ranking_fm_control.py::test_22_group_preserving_split"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_19bit_grouped_ranking_fm_control.py::test_23_deterministic_split_rerun"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_19bit_grouped_ranking_fm_control.py::test_24_split_support_thresholds"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_19bit_grouped_ranking_fm_control.py::test_25_property_target_contract"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_19bit_grouped_ranking_fm_control.py::test_26_feature_contract_unchanged"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_19bit_grouped_ranking_fm_control.py::test_27_product_leakage_absence"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_19bit_grouped_ranking_fm_control.py::test_28_pair_construction_correctness"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_19bit_grouped_ranking_fm_control.py::test_29_pair_target_sign_correctness"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_19bit_grouped_ranking_fm_control.py::test_30_pair_threshold_correctness"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_19bit_grouped_ranking_fm_control.py::test_31_pair_cap_deterministic"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_19bit_grouped_ranking_fm_control.py::test_32_ranknet_loss_fixture"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_19bit_grouped_ranking_fm_control.py::test_33_hybrid_loss_alpha_zero_equals_pointwise"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_19bit_grouped_ranking_fm_control.py::test_34_fm_architecture_remains_quadratic"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_19bit_grouped_ranking_fm_control.py::test_35_validation_only_checkpoint_selection"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_19bit_grouped_ranking_fm_control.py::test_36_test_untouched_during_tuning"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_19bit_grouped_ranking_fm_control.py::test_37_parent_spearman_fixture"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_19bit_grouped_ranking_fm_control.py::test_38_kendall_fixture"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_19bit_grouped_ranking_fm_control.py::test_39_ndcg_fixture"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_19bit_grouped_ranking_fm_control.py::test_40_top1_regret_fixture"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_19bit_grouped_ranking_fm_control.py::test_41_normalized_regret_fixture"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_19bit_grouped_ranking_fm_control.py::test_42_bootstrap_ci_deterministic"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_19bit_grouped_ranking_fm_control.py::test_43_site_diverse_shuffle"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_19bit_grouped_ranking_fm_control.py::test_44_insert_diverse_shuffle"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_19bit_grouped_ranking_fm_control.py::test_45_residual_valid_state_shuffle"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_19bit_grouped_ranking_fm_control.py::test_46_reserved_residual_never_generated"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_19bit_grouped_ranking_fm_control.py::test_47_pointwise_quadratic_export"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_19bit_grouped_ranking_fm_control.py::test_48_ranking_fm_quadratic_export"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_19bit_grouped_ranking_fm_control.py::test_49_direct_vs_export_equivalence"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_19bit_grouped_ranking_fm_control.py::test_50_existing_controlled_2k_fm_unchanged"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_19bit_grouped_ranking_fm_control.py::test_51_existing_residual_repair_unchanged"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_19bit_grouped_ranking_fm_control.py::test_52_existing_codec_unchanged"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_19bit_grouped_ranking_fm_control.py::test_53_protected_checksum_unchanged"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_blocker_repair.py::test_001_residual_mapping_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_blocker_repair.py::test_002_reserved_state_rejected"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_blocker_repair.py::test_003_ambiguous_residual_is_r2"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_blocker_repair.py::test_004_remote_residual_is_r2"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_blocker_repair.py::test_005_symmetry_rank_instability_is_s2"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_blocker_repair.py::test_006_rooted_serialization_instability_is_s8"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_blocker_repair.py::test_007_prerequisite_passed"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_blocker_repair.py::test_008_residual_accounting_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_blocker_repair.py::test_009_residual_total_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_blocker_repair.py::test_010_residual_failure_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_blocker_repair.py::test_011_residual_unexpected_zero"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_blocker_repair.py::test_012_residual_silent_drop_zero"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_blocker_repair.py::test_013_residual_semantic_roundtrip_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_blocker_repair.py::test_014_residual_application_failure_preserved"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_blocker_repair.py::test_015_residual_categories_complete"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_blocker_repair.py::test_016_site_failure_count_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_blocker_repair.py::test_017_site_failure_parents_unique"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_blocker_repair.py::test_018_site_category_counts_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_blocker_repair.py::test_019_site_candidate_count_mismatch_zero"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_blocker_repair.py::test_020_site_signature_collision_zero"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_blocker_repair.py::test_021_site_contract_change_is_blocking"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_blocker_repair.py::test_022_command_semantics_not_changed"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_blocker_repair.py::test_023_full_replay_not_run"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_blocker_repair.py::test_024_ready_remains_no"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_blocker_repair.py::test_025_next_action_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_blocker_repair.py::test_026_site_transport_known_cases_pass"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_blocker_repair.py::test_027_site_transport_preserves_all_known_keys"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_001_previous_decision_readable"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_002_previous_decision_ready"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_003_previous_next_step_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_004_draft_codebook_checksum_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_005_draft_layout_readable"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_006_protected_checksum_generated"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_007_production_row_count"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_008_unique_identity_count"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_009_unique_integer_count"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_010_integer_range_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_011_unique_bitstrings"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_012_bitstrings_length_15"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_013_bitstrings_binary_only"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_014_code_collision_zero"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_015_alias_zero"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_016_missing_code_zero"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_017_unused_code_zero"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_018_draft_to_production_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_019_production_file_checksum"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_020_production_semantic_checksum"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_021_mapping_checksum_preserved"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_022_codebook_codec_version"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_023_codebook_immutable_manifest"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_024_total_length_24"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_025_site_slice_length_7"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_026_insert_slice_length_15"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_027_residual_slice_length_2"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_028_offsets_non_overlapping"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_029_serialization_roundtrip"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_030_bit_order_integer_relation"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_031_bit_order_manifest_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_032_manifest_layout_validation"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_033_manifest_checksum_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_034_site_onehot_encode"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_035_site_onehot_decode"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_036_site_all_zero_reject"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_037_site_multiple_active_reject"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_038_site_nonbinary_reject"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_039_site_padding_slot_reject"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_040_site_target_not_found"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_041_site_full_control_parent_count"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_042_site_candidate_max_7"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_043_site_ordering_invariance"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_044_insert_all_codes_decode"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_045_insert_all_identities_encode"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_046_insert_encode_decode_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_047_insert_decode_encode_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_048_insert_oov_reject"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_049_insert_nonbinary_reject"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_050_insert_length_reject"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_051_none_residual_roundtrip"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_052_set_e_residual_roundtrip"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_053_set_z_residual_roundtrip"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_054_reserved_10_reject"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_055_set_r_scope_reject"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_056_set_s_scope_reject"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_057_multi_action_reject"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_058_no_silent_none_fallback"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_059_full_encode_24_bits"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_060_full_decode"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_061_full_bit_roundtrip"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_062_invalid_length_23_reject"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_063_invalid_length_25_reject"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_064_wrong_codec_version_reject"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_065_wrong_codebook_checksum_reject"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_066_wrong_site_contract_reject"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_067_wrong_residual_contract_reject"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_068_full_source_accounting"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_069_no_unexpected_failure"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_070_script_exact_in_domain"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_071_product_connectivity_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_072_product_isomeric_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_073_canonical_reload_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_074_oov_explicitly_classified"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_075_scope_excluded_explicitly_classified"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_076_no_silent_row_drop"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_077_site_dependency_response"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_078_insert_dependency_response"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_079_residual_dependency_response"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_080_component_leakage_zero"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_081_reserved_residual_rejection_control"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_082_semantic_recombination_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_083_recombination_accounted"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_084_recombination_no_synthesizability_claim"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_085_version_binding_passed"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_086_checksum_binding_passed"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_087_deterministic_repeat_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_088_prefix_migration_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_089_prefix_zero_collision_zero"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_090_prefix_one_disjoint"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_091_reverse_migration_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_092_site_perturbation_preserves_other_blocks"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_093_insert_perturbation_preserves_other_blocks"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_094_residual_perturbation_preserves_other_blocks"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_095_no_model_training"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_096_no_qubo_or_solver"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_097_corrupted_codebook_version_reject"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_098_candidate_count_overflow_reject"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_099_ez_not_applicable_is_explicit"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_24bit_solver_codec_control.py::test_100_bit_order_mismatch_reject"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_250k_source_nestedness.py::test_deterministic_key_is_stable_and_release_bound"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_250k_source_nestedness.py::test_frozen_25k_is_exact_prefix_of_250k"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_25k_replay_gate.py::test_legacy_baseline_and_fixed_denominator_are_reproduced"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_25k_replay_gate.py::test_original_failure_file_and_source_binding_are_unchanged"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_25k_replay_gate.py::test_replay_api_and_serialized_actions_do_not_leak_target"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_25k_replay_gate.py::test_stereo_complete_gate_has_no_silent_exclusion"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_25k_replay_gate.py::test_taxonomy_and_attachment_audits_are_complete"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_ae_dataset.py::test_fragment_vocabulary_uses_canonical_graph_identity"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_ae_dataset.py::test_site_signature_is_stable_and_ignores_inserted_target"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_expanded_bit_layout_design.py::test_01_preflight_decision_contract"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_expanded_bit_layout_design.py::test_02_preflight_summary_checksum"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_expanded_bit_layout_design.py::test_03_full_row_accounting"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_expanded_bit_layout_design.py::test_04_insert_oov_raw_flag_count"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_expanded_bit_layout_design.py::test_05_residual_unsupported_raw_flag_count"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_expanded_bit_layout_design.py::test_06_site_overflow_raw_flag_count"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_expanded_bit_layout_design.py::test_07_failure_overlap_combinations"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_expanded_bit_layout_design.py::test_08_primary_residual_difference_explained"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_expanded_bit_layout_design.py::test_09_failure_overlap_accounts_for_every_row"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_expanded_bit_layout_design.py::test_10_site_s6_is_partial"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_expanded_bit_layout_design.py::test_11_site_s7_is_minimum_sufficient"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_expanded_bit_layout_design.py::test_12_site_s8_has_one_observed_spare"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_expanded_bit_layout_design.py::test_13_site_exactly_one_term_counts"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_expanded_bit_layout_design.py::test_14_required_insert_bits_fixture"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_expanded_bit_layout_design.py::test_15_canonical_residual_signature_is_order_stable"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_expanded_bit_layout_design.py::test_16_current_residual_supported_signatures"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_expanded_bit_layout_design.py::test_17_residual_layout_comparison_preserves_invalid_state"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_expanded_bit_layout_design.py::test_18_residual_raw_actions_have_eight_actual_signatures"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_expanded_bit_layout_design.py::test_19_residual_single_and_multiple_action_counts"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_expanded_bit_layout_design.py::test_20_residual_taxonomy_is_replay_valid"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_expanded_bit_layout_design.py::test_21_tetrahedral_target_reference_is_not_always_attachment"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_expanded_bit_layout_design.py::test_22_stable_fraction_is_deterministic"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_expanded_bit_layout_design.py::test_23_component_split_extension_is_deterministic"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_expanded_bit_layout_design.py::test_24_existing_component_assignment_is_preserved"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_expanded_bit_layout_design.py::test_25_component_split_never_creates_unknown_label"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_expanded_bit_layout_design.py::test_26_train_frequency_uses_train_only"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_expanded_bit_layout_design.py::test_27_validation_test_oov_is_explicit"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_expanded_bit_layout_design.py::test_28_vocabulary_coverage_is_monotonic"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_expanded_bit_layout_design.py::test_29_validation_identity_cannot_change_train_order"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_expanded_bit_layout_design.py::test_30_gray_consecutive_ids_have_hamming_one"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_expanded_bit_layout_design.py::test_31_integer_code_width_and_roundtrip"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_expanded_bit_layout_design.py::test_32_fragment_fingerprint_is_binary_and_fixed"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_expanded_bit_layout_design.py::test_33_encoding_offline_audit_is_collision_free"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_expanded_bit_layout_design.py::test_34_encoding_audit_declares_no_validation_test_use"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_expanded_bit_layout_design.py::test_35_config_forbids_implementation_and_training"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_expanded_bit_layout_design.py::test_36_site_semantics_remain_onehot"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_expanded_bit_layout_design.py::test_37_legacy_insert_prefix_has_exact_expansion_width"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_expanded_bit_layout_design.py::test_38_oov_policy_is_closed_vocabulary"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_expanded_bit_layout_design.py::test_39_all_protected_input_checksums_match"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_expanded_bit_layout_design.py::test_40_protected_checksum_diff_fixture"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_observed_mmp_v1.py::test_checksum_parser_fails_loudly_on_missing_or_mismatch_entry"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_observed_mmp_v1.py::test_historical_baseline_and_no_training_scope_are_preserved"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_observed_mmp_v1.py::test_mmpdb_single_cut_reconstruction_is_deterministic"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_observed_mmp_v1.py::test_only_official_https_ebi_domain_is_allowed_and_beta_is_rejected"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_observed_mmp_v1.py::test_release_number_detection_is_integer_only_and_deterministic"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_observed_mmp_v1.py::test_resolver_requires_pinned_and_latest_to_match"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_observed_mmp_v1.py::test_rooted_environment_compat_is_deterministic_for_alkene_parent"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_observed_mmp_v1.py::test_tar_path_traversal_is_rejected"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_versioned_codec_v2_control.py::test_phase_b_report_001_residual_focused_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_versioned_codec_v2_control.py::test_phase_b_report_002_v1_conversion_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_versioned_codec_v2_control.py::test_phase_b_report_003_site_semantic_invariance_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_versioned_codec_v2_control.py::test_phase_b_report_004_manifest_is_bound_and_27_bit"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_versioned_codec_v2_control.py::test_phase_b_report_005_full_replay_marker_is_single_run"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_versioned_codec_v2_control.py::test_phase_b_unit_001_layout_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_versioned_codec_v2_control.py::test_phase_b_unit_002_action_mapping_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_versioned_codec_v2_control.py::test_phase_b_unit_003_parse_27_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_versioned_codec_v2_control.py::test_phase_b_unit_004_none_zero_canonical"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_versioned_codec_v2_control.py::test_phase_b_unit_005_none_nonzero_rejected"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_versioned_codec_v2_control.py::test_phase_b_unit_006_ez_range_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_versioned_codec_v2_control.py::test_phase_b_unit_007_out_of_range_rejected"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_versioned_codec_v2_control.py::test_phase_b_unit_008_reserved_rejected_for_every_target"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_versioned_codec_v2_control.py::test_phase_b_unit_009_inapplicable_target_rejected"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_versioned_codec_v2_control.py::test_report_001_prerequisite_passed"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_versioned_codec_v2_control.py::test_report_002_phase_a_accounting_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_versioned_codec_v2_control.py::test_report_003_phase_a_unexpected_zero"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_versioned_codec_v2_control.py::test_report_004_ground_truth_targets_identified"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_versioned_codec_v2_control.py::test_report_005_target_identity_invariant"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_versioned_codec_v2_control.py::test_report_006_target_collision_alias_zero"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_versioned_codec_v2_control.py::test_report_007_capacity_matches_distribution"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_versioned_codec_v2_control.py::test_report_008_v1_protected"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_versioned_codec_v2_control.py::test_report_009_full_replay_not_run_before_gates"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_versioned_codec_v2_control.py::test_report_010_historical_v1_gate_preserved"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_versioned_codec_v2_control.py::test_unit_001_required_target_bits"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_versioned_codec_v2_control.py::test_unit_002_target_key_renumber_invariant"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_versioned_codec_v2_control.py::test_unit_003_target_key_excludes_map_numbers"
+    },
+    {
+      "status": "passed",
+      "test": "test_chembl_versioned_codec_v2_control.py::test_unit_004_strict_reload_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_compositional_component_schema.py::test_component_schema_uses_stable_cut_side_and_preserves_direction"
+    },
+    {
+      "status": "passed",
+      "test": "test_compositional_component_schema.py::test_empty_stereo_is_not_missing"
+    },
+    {
+      "status": "passed",
+      "test": "test_compositional_component_schema.py::test_stereo_action_must_be_in_schema_vocabulary"
+    },
+    {
+      "status": "passed",
+      "test": "test_compositional_generalization.py::test_unseen_exact_with_seen_components_is_separate_from_oov"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_3_11_2_site_oracle_repair.py::test_01_all_eight_site_codes_are_generated_in_binary_order"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_3_11_2_site_oracle_repair.py::test_02_each_site_code_is_exact_three_bit_binary"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_3_11_2_site_oracle_repair.py::test_03_raw_hard_code_enters_adapter_without_site_encoder"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_3_11_2_site_oracle_repair.py::test_04_target_site_key_is_not_an_oracle_decode_argument"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_3_11_2_site_oracle_repair.py::test_05_good_code_intersection_is_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_3_11_2_site_oracle_repair.py::test_06_no_good_code_is_represented_by_empty_intersection"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_3_11_2_site_oracle_repair.py::test_07_hamming_distance_is_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_3_11_2_site_oracle_repair.py::test_08_same_component_solver_uses_one_shared_code"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_3_11_2_site_oracle_repair.py::test_09_solver_respects_incompatible_component_conflict"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_3_11_2_site_oracle_repair.py::test_10_train_only_assignment_ignores_validation_objective"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_3_11_2_site_oracle_repair.py::test_11_all_split_solver_is_explicitly_diagnostic"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_3_11_2_site_oracle_repair.py::test_12_site_codebook_has_exactly_eight_global_queries"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_3_11_2_site_oracle_repair.py::test_13_codebook_index_is_big_endian_hard_three_bit"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_3_11_2_site_oracle_repair.py::test_14_no_row_or_parent_query_lookup_exists"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_3_11_2_site_oracle_repair.py::test_15_continuous_bypass_remains_absent"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_3_11_2_site_oracle_repair.py::test_16_component_assignment_is_exact_and_shared"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_3_11_2_site_oracle_repair.py::test_17_insert_and_residual_partitions_are_unchanged"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_3_11_2_site_oracle_repair.py::test_18_equivalent_target_mask_is_used_as_a_set"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_3_11_2_site_oracle_repair.py::test_19_exact_oracle_emits_eight_predictions_per_row"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_3_11_2_site_oracle_repair.py::test_20_query_adapter_and_oracle_are_cpu_safe_and_finite"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_3_11_2_site_oracle_repair.py::test_21_query_codebook_initialization_is_reproducible_from_checkpoint_state"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_3_11_2_site_oracle_repair.py::test_22_failure_classification_separates_low_row_oracle"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_3_11_2_site_oracle_repair.py::test_23_config_forbids_data_and_downstream_reruns"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_3_11_2_site_oracle_repair.py::test_24_protected_input_checksums_match"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_3_11_2_site_oracle_repair.py::test_25_failed_checkpoint_is_preserved_and_has_expected_checksum"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_6_11_2_19bit_control.py::test_01_latent_width_is_exactly_19_without_padding"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_6_11_2_19bit_control.py::test_02_component_slices_are_exactly_6_11_2"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_6_11_2_19bit_control.py::test_03_concatenate_then_split_is_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_6_11_2_19bit_control.py::test_04_strict_site_onehot_accepts_only_valid_observed_slot"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_6_11_2_19bit_control.py::test_05_invalid_site_onehot_is_rejected"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_6_11_2_19bit_control.py::test_06_unavailable_parent_local_padding_slot_is_rejected"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_6_11_2_19bit_control.py::test_07_site_decoder_is_direct_slot_indexing"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_6_11_2_19bit_control.py::test_08_candidate_shuffle_preserves_normalized_order"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_6_11_2_19bit_control.py::test_09_atom_map_permutation_preserves_order"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_6_11_2_19bit_control.py::test_10_atom_renumbering_preserves_order"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_6_11_2_19bit_control.py::test_11_insert_checkpoint_selected_state_strict_loads"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_6_11_2_19bit_control.py::test_12_residual_checkpoint_selected_state_strict_loads"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_6_11_2_19bit_control.py::test_13_checkpoint_reload_is_deterministic"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_6_11_2_19bit_control.py::test_14_repeated_hard19_inference_is_identical"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_6_11_2_19bit_control.py::test_15_zero_training_product_replay_smoke_is_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_6_11_2_19bit_control.py::test_16_failure_taxonomy_separates_set_z_stereo_failure"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_6_11_2_19bit_dependency_recombination.py::test_01_one_component_only_mutation_is_enforced"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_6_11_2_19bit_dependency_recombination.py::test_02_site_mutation_changes_to_an_existing_slot"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_6_11_2_19bit_dependency_recombination.py::test_03_padding_slot_mutation_is_rejected"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_6_11_2_19bit_dependency_recombination.py::test_04_insert_mutation_changes_only_fragment_code"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_6_11_2_19bit_dependency_recombination.py::test_05_residual_mutation_changes_only_residual_code"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_6_11_2_19bit_dependency_recombination.py::test_06_component_leakage_is_detected"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_6_11_2_19bit_dependency_recombination.py::test_07_silent_fallback_is_detected"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_6_11_2_19bit_dependency_recombination.py::test_08_same_parent_site_semantics_are_accepted"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_6_11_2_19bit_dependency_recombination.py::test_09_cross_parent_raw_site_copy_is_rejected"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_6_11_2_19bit_dependency_recombination.py::test_10_compatibility_filtered_recombination_is_primary"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_6_11_2_19bit_dependency_recombination.py::test_11_blind_recombination_is_not_primary"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_6_11_2_19bit_dependency_recombination.py::test_12_deterministic_seed_reproduces_mutation_and_donor_order"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_6_11_2_19bit_dependency_recombination.py::test_13_required_failure_taxonomy_is_recordable"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_6_11_2_19bit_dependency_recombination.py::test_14_existing_exact_19bit_contract_and_control_are_unchanged"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_6_11_2_19bit_residual_repair.py::test_01_existing_residual_mapping_provenance_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_6_11_2_19bit_residual_repair.py::test_02_exactly_two_hard_binary_bits_are_accepted"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_6_11_2_19bit_residual_repair.py::test_03_non_binary_values_are_rejected"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_6_11_2_19bit_residual_repair.py::test_04_wrong_bit_length_is_rejected"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_6_11_2_19bit_residual_repair.py::test_05_reserved_code_is_explicitly_rejected"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_6_11_2_19bit_residual_repair.py::test_06_none_deterministic_decode"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_6_11_2_19bit_residual_repair.py::test_07_set_e_deterministic_decode"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_6_11_2_19bit_residual_repair.py::test_08_set_z_deterministic_decode"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_6_11_2_19bit_residual_repair.py::test_09_same_bits_always_produce_the_same_action"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_6_11_2_19bit_residual_repair.py::test_10_no_learned_head_dependency"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_6_11_2_19bit_residual_repair.py::test_11_no_checkpoint_prediction_dependency"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_6_11_2_19bit_residual_repair.py::test_12_no_parent_dependent_action_remapping"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_6_11_2_19bit_residual_repair.py::test_13_no_fragment_dependent_action_remapping"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_6_11_2_19bit_residual_repair.py::test_14_decode_and_applicability_are_separated"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_6_11_2_19bit_residual_repair.py::test_15_decode_and_application_are_separated"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_6_11_2_19bit_residual_repair.py::test_16_inapplicable_set_e_remains_decoded_set_e"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_6_11_2_19bit_residual_repair.py::test_17_inapplicable_set_z_remains_decoded_set_z"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_6_11_2_19bit_residual_repair.py::test_18_no_silent_fallback"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_6_11_2_19bit_residual_repair.py::test_19_no_exception_to_none_fallback"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_6_11_2_19bit_residual_repair.py::test_20_site_preservation_under_residual_only_mutation"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_6_11_2_19bit_residual_repair.py::test_21_insert_preservation_under_residual_only_mutation"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_6_11_2_19bit_residual_repair.py::test_22_applicable_set_e_fixture"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_6_11_2_19bit_residual_repair.py::test_23_applicable_set_z_fixture"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_6_11_2_19bit_residual_repair.py::test_24_non_stereogenic_double_bond_fixture"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_6_11_2_19bit_residual_repair.py::test_25_no_double_bond_fixture"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_6_11_2_19bit_residual_repair.py::test_26_atom_renumber_invariance"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_6_11_2_19bit_residual_repair.py::test_27_atom_map_permutation_invariance"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_6_11_2_19bit_residual_repair.py::test_28_atom_map_removal_invariance"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_6_11_2_19bit_residual_repair.py::test_29_bond_endpoint_reversal_invariance"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_6_11_2_19bit_residual_repair.py::test_30_canonical_reload_invariance"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_6_11_2_19bit_residual_repair.py::test_31_random_smiles_reload_invariance"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_6_11_2_19bit_residual_repair.py::test_32_sanitization_roundtrip_invariance"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_6_11_2_19bit_residual_repair.py::test_33_known_set_z_five_rows_are_retained"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_6_11_2_19bit_residual_repair.py::test_34_known_set_e_row_is_retained"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_6_11_2_19bit_residual_repair.py::test_35_existing_19bit_layout_is_unchanged"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_6_11_2_19bit_residual_repair.py::test_36_existing_site_ordering_is_unchanged"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_6_11_2_19bit_residual_repair.py::test_37_existing_insert_codebook_is_unchanged"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_6_11_2_19bit_residual_repair.py::test_38_failure_taxonomy_is_recorded"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_6_11_2_19bit_residual_repair.py::test_39_deterministic_rerun_produces_identical_output"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_bsq_6_11_2_19bit_residual_repair.py::test_40_protected_existing_files_are_unchanged"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_causal_factorized_ae.py::test_causal_checkpoint_save_load_is_identical"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_causal_factorized_ae.py::test_causal_latent_shape_is_b_16"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_causal_factorized_ae.py::test_causal_partition_is_5_10_1"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_causal_factorized_ae.py::test_causal_vocabulary_is_train_only"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_causal_factorized_ae.py::test_composition_donors_require_observed_train_positive_rows"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_causal_factorized_ae.py::test_decoder_keys_are_shared_as_encoder_targets"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_causal_factorized_ae.py::test_final_free_running_decode_has_no_teacher_forcing"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_causal_factorized_ae.py::test_fragment_query_uses_only_z_inserted"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_causal_factorized_ae.py::test_inserted_encoder_receives_no_parent_site_or_residual_target"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_causal_factorized_ae.py::test_label_oracle_target_use_is_evaluation_only"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_causal_factorized_ae.py::test_parent_global_embedding_has_no_component_logit_path"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_causal_factorized_ae.py::test_query_projections_have_no_bias"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_causal_factorized_ae.py::test_residual_encoder_receives_no_parent_or_fragment_target"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_causal_factorized_ae.py::test_residual_query_uses_only_z_residual"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_causal_factorized_ae.py::test_site_encoder_receives_no_inserted_or_residual_target"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_causal_factorized_ae.py::test_site_query_uses_only_z_site_and_local_candidates"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_causal_factorized_ae.py::test_validation_targets_are_not_decoder_inference_features"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_causal_factorized_ae.py::test_zero_blocks_create_neutral_component_queries"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_causal_structured_bsq_3_11_2.py::test_01_site_block_is_exactly_3_bits"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_causal_structured_bsq_3_11_2.py::test_02_insert_block_is_exactly_11_bits"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_causal_structured_bsq_3_11_2.py::test_03_residual_block_is_exactly_2_bits"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_causal_structured_bsq_3_11_2.py::test_04_full_latent_is_exactly_16_bits"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_causal_structured_bsq_3_11_2.py::test_05_hard_values_are_exact_zero_or_one"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_causal_structured_bsq_3_11_2.py::test_06_evaluation_is_deterministic"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_causal_structured_bsq_3_11_2.py::test_07_hard_code_export_reload_is_identical"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_causal_structured_bsq_3_11_2.py::test_08_continuous_bypass_is_absent"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_causal_structured_bsq_3_11_2.py::test_09_teacher_is_not_required_for_inference"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_causal_structured_bsq_3_11_2.py::test_10_target_free_decode_api_has_no_target_argument"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_causal_structured_bsq_3_11_2.py::test_11_same_component_code_is_consistent"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_causal_structured_bsq_3_11_2.py::test_12_insert_incompatible_collision_is_detected"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_causal_structured_bsq_3_11_2.py::test_13_residual_incompatible_collision_is_detected"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_causal_structured_bsq_3_11_2.py::test_14_same_parent_site_collision_is_detected"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_causal_structured_bsq_3_11_2.py::test_15_equivalent_same_target_is_not_full_code_collision"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_causal_structured_bsq_3_11_2.py::test_16_zero_insert_code_changes_fragment_query"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_causal_structured_bsq_3_11_2.py::test_17_shuffle_insert_code_changes_fragment_query"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_causal_structured_bsq_3_11_2.py::test_18_site_code_controls_only_site_query_adapter"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_causal_structured_bsq_3_11_2.py::test_19_zero_full_code_has_no_parent_global_shortcut"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_causal_structured_bsq_3_11_2.py::test_20_residual_macro_metrics_include_present_classes"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_causal_structured_bsq_3_11_2.py::test_21_label_oracle_target_masks_have_full_recall"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_causal_structured_bsq_3_11_2.py::test_22_prequant_and_hard_outputs_are_separate"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_causal_structured_bsq_3_11_2.py::test_23_threshold_margin_is_finite"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_causal_structured_bsq_3_11_2.py::test_24_forward_and_backward_have_no_nan_or_inf"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_causal_structured_bsq_3_11_2.py::test_25_cpu_execution_is_supported"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_causal_structured_bsq_3_11_2.py::test_26_cpu_fallback_is_explicit_when_mps_not_requested"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_causal_structured_bsq_3_11_2.py::test_27_existing_continuous_partition_is_unchanged"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_causal_structured_bsq_3_11_2.py::test_28_manifest_checksum_is_preserved"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_causal_structured_bsq_3_11_2.py::test_29_record_ids_and_splits_are_preserved"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_causal_structured_bsq_3_11_2.py::test_30_train_only_vocabulary_and_checkpoint_roundtrip_are_preserved"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_conditional_fm_baseline.py::test_01_residual_repair_preflight_gate"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_conditional_fm_baseline.py::test_02_controlled_2k_row_accounting"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_conditional_fm_baseline.py::test_03_existing_split_preserved"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_conditional_fm_baseline.py::test_04_19bit_exact_length"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_conditional_fm_baseline.py::test_05_hard_binary_latent_only"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_conditional_fm_baseline.py::test_06_site_exactly_one"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_conditional_fm_baseline.py::test_07_reserved_residual_10_rejection"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_conditional_fm_baseline.py::test_08_residual_mapping_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_conditional_fm_baseline.py::test_09_parent_only_feature_provenance"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_conditional_fm_baseline.py::test_10_product_fingerprint_leakage_absence"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_conditional_fm_baseline.py::test_11_morgan_fingerprint_deterministic"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_conditional_fm_baseline.py::test_12_feature_index_contract_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_conditional_fm_baseline.py::test_13_delta_qed_formula_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_conditional_fm_baseline.py::test_14_delta_logp_formula_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_conditional_fm_baseline.py::test_15_sa_sign_convention_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_conditional_fm_baseline.py::test_16_train_only_target_normalization"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_conditional_fm_baseline.py::test_17_global_mean_baseline"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_conditional_fm_baseline.py::test_18_parent_only_ridge"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_conditional_fm_baseline.py::test_19_edit_only_ridge"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_conditional_fm_baseline.py::test_20_conditional_ridge"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_conditional_fm_baseline.py::test_21_fm_forward_shape"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_conditional_fm_baseline.py::test_22_fm_efficient_interaction_formula_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_conditional_fm_baseline.py::test_23_fm_direct_pairwise_formula_equivalence"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_conditional_fm_baseline.py::test_24_fm_gradient_finite"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_conditional_fm_baseline.py::test_25_fm_deterministic_seed"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_conditional_fm_baseline.py::test_26_validation_only_checkpoint_selection"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_conditional_fm_baseline.py::test_27_test_set_untouched_during_tuning"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_conditional_fm_baseline.py::test_28_z_zero_ablation"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_conditional_fm_baseline.py::test_29_z_shuffle_ablation"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_conditional_fm_baseline.py::test_30_c_shuffle_ablation"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_conditional_fm_baseline.py::test_31_site_shuffle_block_boundary"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_conditional_fm_baseline.py::test_32_insert_shuffle_block_boundary"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_conditional_fm_baseline.py::test_33_residual_shuffle_block_boundary"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_conditional_fm_baseline.py::test_34_parent_group_metric_deterministic"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_conditional_fm_baseline.py::test_35_top1_regret_exact_fixture"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_conditional_fm_baseline.py::test_36_ndcg_fixture"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_conditional_fm_baseline.py::test_37_parent_conditioned_quadratic_export"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_conditional_fm_baseline.py::test_38_direct_fm_vs_quadratic_equivalence"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_conditional_fm_baseline.py::test_39_reserved_residual_penalty_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_conditional_fm_baseline.py::test_40_site_onehot_penalty_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_conditional_fm_baseline.py::test_41_existing_codec_files_unchanged"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_conditional_fm_baseline.py::test_42_existing_residual_repair_files_unchanged"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_conditional_fm_baseline.py::test_43_protected_checksum_unchanged"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_repair.py::test_conditional_retrieval_score_shape"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_repair.py::test_final_free_running_path_has_no_teacher_forcing"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_repair.py::test_full_train_vocabulary_fragment_mask_has_target_recall_one"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_repair.py::test_oracle_latent_is_restricted_to_train_rows"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_repair.py::test_oracle_row_embedding_is_not_part_of_final_encoder_interface"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_repair.py::test_repair_checkpoint_save_load_is_identical"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_repair.py::test_retrieval_vocabulary_is_built_from_train_only"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_semantic_latent.py::test_component_composition_oracle_is_evaluation_only"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_semantic_latent.py::test_final_semantic_free_run_has_no_teacher_forcing"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_semantic_latent.py::test_inserted_head_directly_receives_only_inserted_block"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_semantic_latent.py::test_prototype_is_shared_by_component_id"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_semantic_latent.py::test_prototype_vocabulary_is_built_from_train_only"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_semantic_latent.py::test_residual_heads_directly_receive_only_residual_block"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_semantic_latent.py::test_same_component_swap_changes_only_requested_block"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_semantic_latent.py::test_semantic_latent_shape_is_exactly_16"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_semantic_latent.py::test_semantic_model_has_no_row_specific_oracle_embedding"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_semantic_latent.py::test_semantic_partition_is_5_10_1"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_semantic_latent.py::test_site_head_directly_receives_only_site_block"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_2k_semantic_latent.py::test_validation_targets_are_not_semantic_inference_features"
+    },
+    {
+      "status": "passed",
+      "test": "test_controlled_manifest_runtime.py::test_primary_and_diagnostic_controlled_manifests_are_explicitly_separated"
+    },
+    {
+      "status": "passed",
+      "test": "test_cut_enumeration.py::test_directed_cut_enumeration"
+    },
+    {
+      "status": "passed",
+      "test": "test_decoder_mask.py::test_decoder_logits_can_depend_on_latent_z"
+    },
+    {
+      "status": "passed",
+      "test": "test_decoder_mask.py::test_decoder_mask_blocks_invalid_candidate"
+    },
+    {
+      "status": "passed",
+      "test": "test_edit_schema.py::test_edit_schema_validation"
+    },
+    {
+      "status": "passed",
+      "test": "test_equivalent_site_set_loss.py::test_equivalent_site_set_loss_accepts_probability_on_either_valid_site"
+    },
+    {
+      "status": "passed",
+      "test": "test_fragment_vocab.py::test_oov_fragment_handling"
+    },
+    {
+      "status": "passed",
+      "test": "test_generation_metrics.py::test_generation_validity_metric_correctness"
+    },
+    {
+      "status": "passed",
+      "test": "test_graph_apply_product_exact.py::test_parent_plus_structured_script_replays_without_target_input"
+    },
+    {
+      "status": "passed",
+      "test": "test_intermediate_attachment_sets.py::test_attachment_set_classification_distinguishes_equivalence"
+    },
+    {
+      "status": "passed",
+      "test": "test_intermediate_pair_dedup.py::test_intermediate_pairs_are_unique_and_directionally_complete"
+    },
+    {
+      "status": "passed",
+      "test": "test_intermediate_replay_gate.py::test_frozen_25k_regression_gate_passed_without_checksum_changes"
+    },
+    {
+      "status": "passed",
+      "test": "test_intermediate_replay_gate.py::test_intermediate_replay_gate_preserves_denominator_when_available"
+    },
+    {
+      "status": "passed",
+      "test": "test_intermediate_resume.py::test_replay_checkpoint_is_complete_and_denominator_bound"
+    },
+    {
+      "status": "passed",
+      "test": "test_intermediate_resume.py::test_source_resume_rejects_config_checksum_mismatch"
+    },
+    {
+      "status": "passed",
+      "test": "test_intermediate_statistics.py::test_entropy_is_deterministic_and_zero_for_constant_outcome"
+    },
+    {
+      "status": "passed",
+      "test": "test_intermediate_statistics.py::test_generalized_context_is_separate_from_parent_specific_context"
+    },
+    {
+      "status": "passed",
+      "test": "test_intermediate_stereo_schema.py::test_multiple_stereo_action_vocabulary_is_explicit"
+    },
+    {
+      "status": "passed",
+      "test": "test_intermediate_stereo_schema.py::test_replay_api_cannot_receive_target_product"
+    },
+    {
+      "status": "passed",
+      "test": "test_nested_scaling_audit.py::test_projection_is_labeled_extrapolation"
+    },
+    {
+      "status": "passed",
+      "test": "test_nested_scaling_audit.py::test_support_coverage_counts_rows_not_categories"
+    },
+    {
+      "status": "passed",
+      "test": "test_parent_local_site_ordering_preflight.py::test_01_ordering_interface_has_no_target_product_split_or_record_input"
+    },
+    {
+      "status": "passed",
+      "test": "test_parent_local_site_ordering_preflight.py::test_02_atom_map_permutation_is_invariant"
+    },
+    {
+      "status": "passed",
+      "test": "test_parent_local_site_ordering_preflight.py::test_03_candidate_input_shuffle_is_equivalence_normalized"
+    },
+    {
+      "status": "passed",
+      "test": "test_parent_local_site_ordering_preflight.py::test_04_binary_serialization_is_invariant"
+    },
+    {
+      "status": "passed",
+      "test": "test_parent_local_site_ordering_preflight.py::test_05_canonical_smiles_reload_is_invariant"
+    },
+    {
+      "status": "passed",
+      "test": "test_parent_local_site_ordering_preflight.py::test_06_noncanonical_smiles_reload_is_invariant"
+    },
+    {
+      "status": "passed",
+      "test": "test_parent_local_site_ordering_preflight.py::test_07_atom_order_permutation_is_invariant"
+    },
+    {
+      "status": "passed",
+      "test": "test_parent_local_site_ordering_preflight.py::test_08_encoding_is_exact_six_bit_binary_exactly_one"
+    },
+    {
+      "status": "passed",
+      "test": "test_parent_local_site_ordering_preflight.py::test_09_direct_decode_has_no_target_query_key_or_scoring_argument"
+    },
+    {
+      "status": "passed",
+      "test": "test_parent_local_site_ordering_preflight.py::test_10_direct_encode_decode_roundtrip"
+    },
+    {
+      "status": "passed",
+      "test": "test_parent_local_site_ordering_preflight.py::test_11_decode_rejects_padding_slot"
+    },
+    {
+      "status": "passed",
+      "test": "test_parent_local_site_ordering_preflight.py::test_12_decode_rejects_nonbinary_or_not_exactly_one"
+    },
+    {
+      "status": "passed",
+      "test": "test_parent_local_site_ordering_preflight.py::test_13_equivalent_sites_share_one_chemical_group"
+    },
+    {
+      "status": "passed",
+      "test": "test_parent_local_site_ordering_preflight.py::test_14_controlled_2k_full_roundtrip_is_chemical_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v2.py::test_collision_metrics_distinguish_harmful_and_benign"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v2.py::test_continuation_temperature_decreases_and_hard_mix_increases"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v2.py::test_distillation_loss_decreases_on_synthetic_example"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v2.py::test_entropy_loss_finite_and_balanced_bits_have_higher_marginal_entropy"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v2.py::test_expected_soft_hamming_formula"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v2.py::test_frozen_teacher_receives_no_gradient"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v2.py::test_lfq_hard_output_is_binary_and_st_gradient_is_nonzero"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v2.py::test_lfq_mode_consistency"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v2.py::test_representation_configs_have_no_per_record_code_targets"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v3.py::test_bit_configs_have_exact_dimensions_and_no_shortcuts"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v3.py::test_fixed_exposure_budget_counts_complete_epoch_examples"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v3.py::test_lfq_with_mlp_projection_has_binary_hard_output"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v3.py::test_mlp_projection_output_shape_and_interface"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v3.py::test_mlp_projection_receives_gradient"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v3.py::test_probe_freeze_disables_all_checkpoint_gradients"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v3.py::test_qubo_pair_count_is_combinatorial_accounting_only"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v4.py::test_bsq_checkpoint_reload_was_deterministic"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v4.py::test_bsq_hard_code_is_exactly_binary"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v4.py::test_bsq_normalized_vector_has_unit_norm"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v4.py::test_bsq_student_receives_gradient_through_hard_decoder_code"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v4.py::test_conditional_decoder_has_no_fragment_target_shortcut_argument"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v4.py::test_conditional_fragment_head_uses_selected_cut_context"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v4.py::test_decoder_input_contract_has_no_continuous_hidden_bypass"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v4.py::test_distilled_student_logits_receive_gradient"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v4.py::test_every_two_bit_pattern_maps_to_valid_state"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v4.py::test_existing_round_trip_artifact_remains_234_of_234"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v4.py::test_factory_registers_all_v4_quantizers"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v4.py::test_fixed_exposure_step_calculation_is_unchanged"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v4.py::test_fragment_fingerprint_cache_is_consistent"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v4.py::test_gray_encode_decode_round_trip"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v4.py::test_grouped_final_hard_code_shape_is_16"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v4.py::test_grouped_hard_state_range_is_zero_to_three"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v4.py::test_grouped_logits_shape_is_batch_8_4"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v4.py::test_hamming_pair_sampler_contains_positive_and_negative_pairs"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v4.py::test_hamming_pair_sampler_is_deterministic"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v4.py::test_local_unseen_codes_are_distinguished_from_observed_codes"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v4.py::test_normal_and_shuffled_binary_codes_change_decoder_logits"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v4.py::test_pair_sampler_declares_bounded_memory_and_no_dataset_matrix"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v4.py::test_representation_v3_reports_remain_present_and_no_go"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v4.py::test_signed_binary_conversion_round_trip"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v4.py::test_soft_gray_bits_are_in_unit_interval"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v4.py::test_teacher_freeze_disables_every_parameter"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v4.py::test_toy_antithetic_gradient_matches_exact_enumeration"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v4.py::test_v4_configs_contain_no_per_record_targets_or_id_features"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v5.py::test_binary_codes_from_continuous_are_exact_and_deterministic"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v5.py::test_centering_produces_near_zero_fit_mean"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v5.py::test_checkpoint_reload_code_stability_is_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v5.py::test_chunked_upper_bound_topk_is_chunk_size_invariant"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v5.py::test_continuous_bottleneck_is_finite_16d"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v5.py::test_continuous_cache_manifest_has_no_target_product"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v5.py::test_decoder_adaptation_audits_and_binary_contract_pass"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v5.py::test_decoder_architecture_has_no_continuous_hidden_bypass"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v5.py::test_decoder_only_freeze_blocks_encoder_rotation_and_projection_gradients"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v5.py::test_fixed_exposure_budget_is_unchanged"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v5.py::test_four_bit_upper_bound_toy_matches_brute_force"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v5.py::test_geometry_summary_uses_exact_binary_code_and_no_full_pair_matrix"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v5.py::test_identity_and_seeded_random_orthogonal_controls"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v5.py::test_integer_to_binary_conversion_uses_exact_16_bits"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v5.py::test_itq_shape_orthogonality_determinism_and_restart_logging"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v5.py::test_preprocessor_fit_indices_are_train_only_and_other_rows_transform_only"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v5.py::test_preprocessor_save_reload_and_checksum_guard"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v5.py::test_radius_neighbor_counts_are_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v5.py::test_rotated_bsq_contract_and_unit_norm"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v5.py::test_sign_zero_is_deterministically_positive"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v5.py::test_signed_binary_round_trip_remains_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v5.py::test_v4_protected_artifacts_remain_unchanged"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v5.py::test_v5_configs_contain_no_id_leakage_or_per_record_targets"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v5.py::test_v5_factory_registers_continuous_and_rotated_quantizers"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v5.py::test_zca_whitening_covariance_is_near_identity"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v5.py::test_zca_whitening_handles_small_eigenvalues"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v6.py::test_alignment_hit_and_minimum_hamming_are_exact"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v6.py::test_alternating_checkpoints_support_resume_and_time_budget_state"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v6.py::test_beam_search_is_deterministic"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v6.py::test_candidate_shape_and_binary_contract"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v6.py::test_code_sets_contain_no_duplicate_codes_per_sample"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v6.py::test_decoder_has_no_continuous_hidden_bypass"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v6.py::test_deduplicate_codes_is_stable"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v6.py::test_encoder_and_decoder_freeze_gradient_audits"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v6.py::test_encoder_prediction_is_exact_16_bit_binary"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v6.py::test_experiment_registry_has_resume_schema_without_dropping_legacy_metrics"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v6.py::test_final_decision_does_not_claim_larger_data_or_quantum_results"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v6.py::test_graph_replayed_candidates_are_exact_and_valid"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v6.py::test_ground_truth_roundtrip_and_no_id_leakage"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v6.py::test_harmful_collision_distinguishes_benign_reuse"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v6.py::test_manifest_checksum_and_mismatch_guard"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v6.py::test_padded_mask_never_selects_invalid_code"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v6.py::test_radius_neighbor_counts"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v6.py::test_selected_target_switching_and_cycle_turnover_are_recorded"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v6.py::test_set_valued_bce_matches_brute_force_min"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v6.py::test_singleton_set_equals_ordinary_bce"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v6.py::test_unresolved_rows_are_retained_and_weight_zero"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v6.py::test_v4_checkpoint_loads_and_v5_protected_artifacts_are_unchanged"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v6.py::test_v5_cache_is_rejected_for_missing_strict_bindings"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v6.py::test_v6_test_status_records_missing_pytest_without_installing_it"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v6.py::test_variable_set_size_and_impossible_sample"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v7.py::test_collision_path_and_unresolved_denominator_are_retained"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v7.py::test_descriptive_decomposition_recomputes_saved_values"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v7.py::test_failed_freeze_audit_run_is_preserved_and_recorded"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v7.py::test_final_decision_stops_small_data_and_full_chembl_progression"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v7.py::test_matrix_checkpoint_exports_exact_binary_shape"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v7.py::test_matrix_freeze_gradient_and_binary_contracts"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v7.py::test_model_ema_state_roundtrip_and_frozen_exactness"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v7.py::test_no_continuous_or_identifier_leakage_is_added"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v7.py::test_optional_stabilizers_are_explicitly_gated_out"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v7.py::test_required_reports_and_figures_exist"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v7.py::test_same_seed_rerun_reuses_checksum_bound_result"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v7.py::test_two_stage_alpha_schedule_has_required_endpoints"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v7.py::test_two_stage_raw_and_ema_are_distinct_and_separately_evaluated"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v7.py::test_v6_three_seed_reproduction_and_manifest_gate_pass"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v7.py::test_variance_matrix_registry_separates_family_and_encoder_seed"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v8.py::test_aromatic_dummy_fragments_are_canonicalized_without_kekulize_failure"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v8.py::test_canonical_keys_survive_atom_renumbering_and_smiles_enumeration"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v8.py::test_cleaning_records_inherited_exclusions_and_duplicate_groups"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v8.py::test_conditional_entropy_counts_parent_context"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v8.py::test_deterministic_assignment_repeats_exactly"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v8.py::test_every_candidate_bit_allocation_sums_to_16_and_code_spaces_match"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v8.py::test_frequency_audit_exposes_singletons_and_repetition_failures"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v8.py::test_harmful_collision_is_distinct_from_benign_cross_parent_reuse"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v8.py::test_new_cli_help_commands_pass_without_mutating_data"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v8.py::test_no_training_or_exhaustive_oracle_or_package_install_was_run"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v8.py::test_oov_and_unresolved_rows_remain_visible"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v8.py::test_parent_split_has_zero_leakage_and_scaffold_split_is_not_fabricated"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v8.py::test_readiness_configuration_is_analysis_only_and_train_vocab_gated"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v8.py::test_readiness_decision_stops_training_and_full_chembl"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v8.py::test_required_reports_figures_and_valid_manifests_exist"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v8.py::test_schema_build_is_deterministic_and_has_no_hidden_failures"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v8.py::test_schema_replays_all_234_rows_and_retains_scope"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v8.py::test_v2_v7_protected_checksums_are_unchanged"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v8.py::test_v6_checkpoint_reloads_binary_shape_and_probe_is_reproducible"
+    },
+    {
+      "status": "passed",
+      "test": "test_representation_v8.py::test_v6_probe_reports_cross_seed_instability_without_generalization_claim"
+    },
+    {
+      "status": "passed",
+      "test": "test_split_leakage.py::test_parent_leakage_clean"
+    },
+    {
+      "status": "passed",
+      "test": "test_stereo_identity.py::test_permutation_parity_is_deterministic"
+    },
+    {
+      "status": "passed",
+      "test": "test_stereo_identity.py::test_remote_r_and_s_parity_survives_atom_renumbering"
+    },
+    {
+      "status": "passed",
+      "test": "test_stereo_identity.py::test_stable_namespaces_round_trip_without_source_row_indices"
+    },
+    {
+      "status": "passed",
+      "test": "test_stereo_preserving_replay.py::test_empty_action_list_and_temporary_map_removal"
+    },
+    {
+      "status": "passed",
+      "test": "test_stereo_preserving_replay.py::test_fragment_internal_double_bond_stereo_is_preserved_deterministically"
+    },
+    {
+      "status": "passed",
+      "test": "test_stereo_preserving_replay.py::test_inserted_fragment_internal_r_or_s_is_preserved"
+    },
+    {
+      "status": "passed",
+      "test": "test_stereo_preserving_replay.py::test_replay_signature_has_no_target_product"
+    },
+    {
+      "status": "passed",
+      "test": "test_structured_chembl_ae.py::test_decoder_interface_has_no_product_or_target_label_arguments"
+    },
+    {
+      "status": "passed",
+      "test": "test_structured_chembl_ae.py::test_structured_bsq_decoder_receives_exact_hard_binary_code"
+    },
+    {
+      "status": "passed",
+      "test": "test_structured_chembl_ae.py::test_structured_continuous_forward_backward_is_finite"
+    },
+    {
+      "status": "passed",
+      "test": "test_train_only_vocab.py::test_train_only_vocab_cutoff_and_oov_are_exact"
+    }
+  ],
+  "runner": "fixture-free manual discovery because pytest is unavailable"
+}

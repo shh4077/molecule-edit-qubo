@@ -1,0 +1,29 @@
+{
+  "blocker_final_decision_sha256": "393170f1d8db0bff333f0a03236672d849e69392db8f4ec49686f7616ba55997",
+  "checks": {
+    "blocker_protected_mutation_zero": true,
+    "blocker_residual_failure_exact": true,
+    "blocker_residual_total_exact": true,
+    "blocker_site_failure_exact": true,
+    "component_checksum_exact": true,
+    "historical_v1_in_domain_exact": true,
+    "historical_v1_ready_no": true,
+    "production_codebook_exact": true,
+    "production_manifest_exact": true,
+    "protected_snapshot_nonempty": true,
+    "source_checksum_exact": true
+  },
+  "component_path": "/Users/hyunho/projects/molecule-edit/latent-edit-fm-qubo/data/chembl_observed_mmp_v1/ae_readiness_v1/cache/compositional_components_250k.parquet",
+  "component_sha256": "e8130b5fe33c4c1c206d3c0caea0c664ae10809c4a6cbd21798c643768d463ba",
+  "git_status_at_start": {
+    "line_count": 4128,
+    "returncode": 0,
+    "sha256": "6bd564b448b7c036ae49ef0805f08884fb0135658ec44086cb04de149528a3e2",
+    "stderr": ""
+  },
+  "source_path": "/Users/hyunho/projects/molecule-edit/latent-edit-fm-qubo/data/chembl_observed_mmp_v1/intermediate_250k/replay_valid_edits_250k.parquet",
+  "source_sha256": "552b57a720bb240b9f449bac7bf8b2c0da57f4b8acb464265fa4837e84b6f507",
+  "status": "PASSED",
+  "v1_codebook_sha256": "c7f0f2b83413a28bc4b4a3da70b708f8411ea00a1c730a2c5cc1ce09dea2bf9b",
+  "v1_codec_manifest_sha256": "0f2ab7e36ef9964f9d2205b2365be86ec77082c4fe2909ddd9564318bcad778d"
+}

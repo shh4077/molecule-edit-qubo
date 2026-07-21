@@ -1,0 +1,24 @@
+{
+  "audited_row_count": 3252,
+  "distinct_target_class_count_distribution": {
+    "1": 2722,
+    "2": 512,
+    "3": 9,
+    "4": 3,
+    "5": 5,
+    "6": 1
+  },
+  "maximum_distinct_target_class_count": 6,
+  "maximum_raw_target_count": 6,
+  "multiple_distinct_target_class_row_count": 530,
+  "multiple_raw_target_row_count": 531,
+  "raw_target_count_distribution": {
+    "1": 2721,
+    "2": 503,
+    "3": 15,
+    "4": 7,
+    "5": 5,
+    "6": 1
+  },
+  "status": "PASSED"
+}

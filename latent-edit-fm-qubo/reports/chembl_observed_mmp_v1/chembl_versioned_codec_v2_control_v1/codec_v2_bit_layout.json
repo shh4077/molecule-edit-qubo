@@ -1,0 +1,91 @@
+{
+  "bit_order_checksum": "38f3567920878ca64d081ba5e7063be4bd4aba008ddf350290aa9c58d2e3b25b",
+  "bit_order_contract": {
+    "canonical_state_rules": {
+      "NONE": "target_selector_must_equal_000",
+      "RESERVED_INVALID": "invalid_for_all_target_selectors",
+      "SET_E_SET_Z": "selector_must_be_less_than_parent_edit_context_target_class_count",
+      "fallback": "forbidden"
+    },
+    "codec_version": "chembl_solver_codec_v2",
+    "concatenation": [
+      "site[0:7]",
+      "insert[7:22]",
+      "residual_target[22:25]",
+      "residual_action[25:27]"
+    ],
+    "display_order": "vector_index_0_is_leftmost",
+    "full_integer_order": "big_endian_msb_first",
+    "insert": {
+      "bit_string_order": "most_significant_bit_first",
+      "indices": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "integer_relation": "code_integer == int(bit_string_15, 2)",
+      "length": 15,
+      "offset": 7
+    },
+    "layout_name": "SITE7_INSERT15_RESIDUAL_TARGET3_RESIDUAL_ACTION2_TOTAL27",
+    "residual_action": {
+      "indices": [
+        25,
+        26
+      ],
+      "length": 2,
+      "mapping": {
+        "00": "NONE",
+        "01": "SET_E",
+        "10": "RESERVED_INVALID",
+        "11": "SET_Z"
+      },
+      "offset": 25
+    },
+    "residual_target": {
+      "indices": [
+        22,
+        23,
+        24
+      ],
+      "integer_relation": "selector == int(bit_string_3, 2)",
+      "length": 3,
+      "offset": 22,
+      "ordering": "stable_site_relative_distinct_product_target_class_order",
+      "unused_and_out_of_range": "STRICT_INVALID"
+    },
+    "schema_version": "chembl_solver_codec_v2.bit_order.v1",
+    "site": {
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "length": 7,
+      "offset": 0
+    },
+    "total_bits": 27,
+    "vector_index_order": "ascending_0_to_26"
+  },
+  "codec_version": "chembl_solver_codec_v2",
+  "layout_name": "SITE7_INSERT15_RESIDUAL_TARGET3_RESIDUAL_ACTION2_TOTAL27",
+  "manifest_sha256": "c1a7e419a6e7dfd0a9130f6c86a24d59c9811a36ade03db76efc8912635f10eb",
+  "status": "ACTIVE_VERSIONED_CODEC_V2",
+  "total_bits": 27
+}

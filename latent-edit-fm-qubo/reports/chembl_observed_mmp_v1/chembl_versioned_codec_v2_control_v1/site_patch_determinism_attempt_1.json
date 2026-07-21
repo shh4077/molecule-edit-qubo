@@ -1,0 +1,11 @@
+{
+  "algorithm": "minimum frozen v1 chemical key across graph-isomorphic transport to one canonical parent",
+  "atom_index_tie_break": false,
+  "bond_index_tie_break": false,
+  "deterministic_parent_ordering_checksum": "7f9f6b2f496bb889c90d7aa9a077ea4959781576f9814f8565e09c8cb46f3379",
+  "known_random_renumber_failures": 0,
+  "known_random_renumber_trials": 1040,
+  "new_chemical_key_field": false,
+  "status": "FAILED",
+  "v1_source_modified": false
+}

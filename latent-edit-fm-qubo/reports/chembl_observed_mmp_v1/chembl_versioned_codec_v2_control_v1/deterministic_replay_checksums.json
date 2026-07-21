@@ -1,0 +1,15 @@
+{
+  "full_replay_reason": "USER_APPROVAL_REQUIRED_TARGET_SELECTOR_3_BITS_OR_MORE",
+  "full_replay_status": "NOT_RUN_PREREQUISITE_FAILED",
+  "phase_a_audit_checksums": {
+    "ordered_record_id_sha256": "b1c8e2a7685b09e1da6632769ba5231dc54a41fc0344f193dfcd0046bafddce3",
+    "residual_target_audit_rows_sha256": "9b7cea208844f97738468eeacff546ab5994bac8d00f49e9b1083a074cb32951",
+    "residual_target_candidate_products_sha256": "d5773322114e61119b12ff590c0314b6b060380a6bef7afad26e7bfcb2e8a1d7",
+    "residual_target_equivalent_classes_sha256": "ac93b3526c5dde0a8d4c6458477915d434232274135ca41477fd298414046604",
+    "residual_target_multiplicity_distribution_sha256": "65f0050b5f8cc8a00b604fc91faea795140895768f7db7f208158276417b4a2f",
+    "residual_target_distance_distribution_sha256": "adcb5b39e858b977760d7ad2b82fb25c33e6b2e2373c7048d260b42d40327c12"
+  },
+  "phase_a_audit_status": "CHECKSUMS_RECORDED",
+  "protected_v1_checksums_preserved": true,
+  "status": "PHASE_A_ONLY_FULL_REPLAY_NOT_RUN"
+}

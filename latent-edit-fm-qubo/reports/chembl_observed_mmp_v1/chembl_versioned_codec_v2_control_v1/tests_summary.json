@@ -1,0 +1,16 @@
+{
+  "compile_import": "PASSED",
+  "full_regression": "NOT_RUN",
+  "full_replay": "NOT_RUN",
+  "phase_a_audit": "PASSED",
+  "phase_a_report_tests": "PASSED_10_OF_10",
+  "phase_a_unit_tests": "PASSED_4_OF_4",
+  "protected_artifact_audit": "PASSED",
+  "related_regression": "NOT_RUN",
+  "residual_v2_focused": "NOT_RUN",
+  "residual_v2_unit": "NOT_RUN",
+  "site_full_129295": "NOT_RUN",
+  "site_known_52": "NOT_RUN",
+  "status": "STOPPED_AFTER_PHASE_A",
+  "v1_v2_compatibility": "NOT_RUN"
+}

@@ -1,0 +1,22 @@
+{
+  "layout_validation": {
+    "checks": {
+      "action_exact": true,
+      "action_mapping_exact": true,
+      "bit_order_exact": true,
+      "codec_version_exact": true,
+      "fallback_disabled": true,
+      "insert_exact": true,
+      "layout_name_exact": true,
+      "site_exact": true,
+      "target_exact": true,
+      "total_bits_27": true,
+      "v1_immutable": true
+    },
+    "status": "PASSED"
+  },
+  "path": "/Users/hyunho/projects/molecule-edit/latent-edit-fm-qubo/reports/chembl_observed_mmp_v1/chembl_versioned_codec_v2_control_v1/codec_v2_manifest.json",
+  "schema_version": "chembl_solver_codec_v2.manifest_checksum.v1",
+  "sha256": "c1a7e419a6e7dfd0a9130f6c86a24d59c9811a36ade03db76efc8912635f10eb",
+  "status": "PASSED"
+}

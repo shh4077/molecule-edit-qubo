@@ -1,0 +1,19 @@
+{
+  "compatibility_rows_path": "/Users/hyunho/projects/molecule-edit/latent-edit-fm-qubo/reports/chembl_observed_mmp_v1/chembl_versioned_codec_v2_control_v1/v1_v2_compatibility_rows.csv",
+  "compatibility_rows_sha256": "47b6fd8f5c7b919c407d94347a930708ff63a54fb25a5aef0db081587a0bd663",
+  "default_selector_restriction": "only NONE uses unconditional target000; E/Z selector is derived from the unique v1 product class",
+  "row_count": 464261,
+  "row_scope": "historical_v1_representable_only",
+  "rule_ez": "preserve_site7_insert15_action2_and_insert_v2_selector_for_the_historical_v1_product_class",
+  "rule_none": "v1_site7 || v1_insert15 || target000 || action00",
+  "schema_version": "chembl_solver_codec_v2.v1_to_v2_conversion.v1",
+  "source_codec_version": "chembl_solver_24bit_v1",
+  "status": "PASSED",
+  "target_codec_version": "chembl_solver_codec_v2",
+  "v1_codebook_mutated": false,
+  "v1_codebook_sha256": "c7f0f2b83413a28bc4b4a3da70b708f8411ea00a1c730a2c5cc1ce09dea2bf9b",
+  "v1_codec_manifest_sha256": "0f2ab7e36ef9964f9d2205b2365be86ec77082c4fe2909ddd9564318bcad778d",
+  "v1_command_semantics_mutated": false,
+  "v1_manifest_mutated": false,
+  "v1_source_mutated": false
+}

@@ -1,0 +1,164 @@
+{
+  "bindings": {
+    "configuration_path": "/Users/hyunho/projects/molecule-edit/latent-edit-fm-qubo/configs/chembl_observed_mmp_v1/chembl_versioned_codec_v2_control_v1.yaml",
+    "configuration_sha256": "40638d0bfe3d61b659b29904011325f5c197cf39b6d37bb64ef2734eee1aa2cb",
+    "immutable_v1_codebook_path": "/Users/hyunho/projects/molecule-edit/latent-edit-fm-qubo/configs/chembl_observed_mmp_v1/chembl_solver_24bit_v1/insert_codebook.csv",
+    "immutable_v1_codebook_semantic_sha256": "f13f59a8dd6a5da77f0c931c595b89cd4912c659d68b42ea685229287109defb",
+    "immutable_v1_codebook_sha256": "c7f0f2b83413a28bc4b4a3da70b708f8411ea00a1c730a2c5cc1ce09dea2bf9b",
+    "immutable_v1_codec_manifest_path": "/Users/hyunho/projects/molecule-edit/latent-edit-fm-qubo/configs/chembl_observed_mmp_v1/chembl_solver_24bit_v1/codec_24bit_manifest.json",
+    "immutable_v1_codec_manifest_sha256": "0f2ab7e36ef9964f9d2205b2365be86ec77082c4fe2909ddd9564318bcad778d",
+    "phase_a_decision_path": "/Users/hyunho/projects/molecule-edit/latent-edit-fm-qubo/reports/chembl_observed_mmp_v1/chembl_versioned_codec_v2_control_v1/phase_a_decision.json",
+    "phase_a_decision_sha256": "ac4a3b645a94115802b5a4e4a95d84ed71b51efce7bfe2755e4cf6e8f48da521",
+    "phase_b_approval_path": "/Users/hyunho/projects/molecule-edit/latent-edit-fm-qubo/reports/chembl_observed_mmp_v1/chembl_versioned_codec_v2_control_v1/phase_b_approval.json",
+    "phase_b_approval_sha256": "425c74ab8ef45b53fa60ae201d6a25192bcbb8b2f6d7399ca4f4da5eeb7c36ab",
+    "rdkit_version": "2026.03.3",
+    "residual_focused_evidence_path": "/Users/hyunho/projects/molecule-edit/latent-edit-fm-qubo/reports/chembl_observed_mmp_v1/chembl_versioned_codec_v2_control_v1/residual_v2_focused_results.json",
+    "residual_focused_evidence_sha256": "65f9f6a4b1ffcff7655a325d85da889cf6df526f0fcd9bf70d427df9de966537",
+    "site_invariance_evidence_path": "/Users/hyunho/projects/molecule-edit/latent-edit-fm-qubo/reports/chembl_observed_mmp_v1/chembl_versioned_codec_v2_control_v1/site_full_invariance_results.json",
+    "site_invariance_evidence_sha256": "c0edc703860de0e5fb12dc1569f9b19eb26f92dc6153db8f332077822da56e05",
+    "site_ordering_path": "/Users/hyunho/projects/molecule-edit/latent-edit-fm-qubo/src/latent_edit/codec/chembl_solver_codec_v2_site_ordering.py",
+    "site_ordering_sha256": "d132e44030b9e482028c5552d26620c9736a7807dc1e89dd12c50c0df57e312f",
+    "source_dataset_path": "/Users/hyunho/projects/molecule-edit/latent-edit-fm-qubo/data/chembl_observed_mmp_v1/intermediate_250k/replay_valid_edits_250k.parquet",
+    "source_dataset_sha256": "552b57a720bb240b9f449bac7bf8b2c0da57f4b8acb464265fa4837e84b6f507",
+    "split_sha256": "96fd98d976e7311de2919a5655ca71029b171246aa5e58e44451f8a0e3f8a061",
+    "target_ordering_path": "/Users/hyunho/projects/molecule-edit/latent-edit-fm-qubo/src/latent_edit/codec/chembl_solver_codec_v2_target_ordering.py",
+    "target_ordering_sha256": "b61ee68b2fcab5e853f43e60bf3a499732741bedeab2b0ca5d19431e2e79d8fa",
+    "v1_v2_compatibility_evidence_path": "/Users/hyunho/projects/molecule-edit/latent-edit-fm-qubo/reports/chembl_observed_mmp_v1/chembl_versioned_codec_v2_control_v1/v1_v2_compatibility_summary.json",
+    "v1_v2_compatibility_evidence_sha256": "10c1195c16ab9b66a74db5c7ef1e5b805c6dcefb4f84cbfc5241c5b9c9644396"
+  },
+  "bit_order_checksum": "38f3567920878ca64d081ba5e7063be4bd4aba008ddf350290aa9c58d2e3b25b",
+  "bit_order_contract": {
+    "canonical_state_rules": {
+      "NONE": "target_selector_must_equal_000",
+      "RESERVED_INVALID": "invalid_for_all_target_selectors",
+      "SET_E_SET_Z": "selector_must_be_less_than_parent_edit_context_target_class_count",
+      "fallback": "forbidden"
+    },
+    "codec_version": "chembl_solver_codec_v2",
+    "concatenation": [
+      "site[0:7]",
+      "insert[7:22]",
+      "residual_target[22:25]",
+      "residual_action[25:27]"
+    ],
+    "display_order": "vector_index_0_is_leftmost",
+    "full_integer_order": "big_endian_msb_first",
+    "insert": {
+      "bit_string_order": "most_significant_bit_first",
+      "indices": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "integer_relation": "code_integer == int(bit_string_15, 2)",
+      "length": 15,
+      "offset": 7
+    },
+    "layout_name": "SITE7_INSERT15_RESIDUAL_TARGET3_RESIDUAL_ACTION2_TOTAL27",
+    "residual_action": {
+      "indices": [
+        25,
+        26
+      ],
+      "length": 2,
+      "mapping": {
+        "00": "NONE",
+        "01": "SET_E",
+        "10": "RESERVED_INVALID",
+        "11": "SET_Z"
+      },
+      "offset": 25
+    },
+    "residual_target": {
+      "indices": [
+        22,
+        23,
+        24
+      ],
+      "integer_relation": "selector == int(bit_string_3, 2)",
+      "length": 3,
+      "offset": 22,
+      "ordering": "stable_site_relative_distinct_product_target_class_order",
+      "unused_and_out_of_range": "STRICT_INVALID"
+    },
+    "schema_version": "chembl_solver_codec_v2.bit_order.v1",
+    "site": {
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "length": 7,
+      "offset": 0
+    },
+    "total_bits": 27,
+    "vector_index_order": "ascending_0_to_26"
+  },
+  "blocks": {
+    "insert": {
+      "length": 15,
+      "offset": 7,
+      "type": "immutable_v1_bijective_codebook"
+    },
+    "residual_action": {
+      "length": 2,
+      "mapping": {
+        "00": "NONE",
+        "01": "SET_E",
+        "10": "RESERVED_INVALID",
+        "11": "SET_Z"
+      },
+      "offset": 25,
+      "reserved_invalid": "10"
+    },
+    "residual_target": {
+      "capacity": 8,
+      "length": 3,
+      "observed_maximum_distinct_target_classes": 6,
+      "offset": 22,
+      "out_of_range_policy": "STRICT_INVALID"
+    },
+    "site": {
+      "length": 7,
+      "offset": 0,
+      "raw_equivalent_orbit_permutation_is_semantic_change": false,
+      "type": "v2_canonical_transport_frozen_v1_key_orbit_one_hot"
+    }
+  },
+  "canonical_state_rules": {
+    "NONE": "target_selector_must_equal_000",
+    "RESERVED_INVALID": "invalid_for_all_target_selectors",
+    "SET_E_SET_Z": "selector_must_be_less_than_parent_edit_context_target_class_count",
+    "fallback": "forbidden"
+  },
+  "codec_implementation_version": "latent_edit.codec.chembl_solver_codec_v2.r1",
+  "codec_version": "chembl_solver_codec_v2",
+  "fm_executed": false,
+  "invalid_state_projection": false,
+  "layout_name": "SITE7_INSERT15_RESIDUAL_TARGET3_RESIDUAL_ACTION2_TOTAL27",
+  "logical_variables": 27,
+  "model_trained": false,
+  "nearest_target_fallback": false,
+  "none_fallback": false,
+  "qubo_generated": false,
+  "schema_version": "chembl_solver_codec_v2.manifest.v1",
+  "solver_executed": false,
+  "v1_command_semantics_mutated": false,
+  "v1_immutable": true
+}

@@ -1,0 +1,13 @@
+{
+  "algorithm": "complete frozen v1 chemical-key orbit under canonical graph transport",
+  "atom_index_tie_break": false,
+  "bond_index_tie_break": false,
+  "equivalent_orbit_policy": "one semantic chemical site class",
+  "full_parent_evidence_path": "/Users/hyunho/projects/molecule-edit/latent-edit-fm-qubo/reports/chembl_observed_mmp_v1/chembl_versioned_codec_v2_control_v1/site_full_invariance_results.json",
+  "full_parent_evidence_sha256": "c0edc703860de0e5fb12dc1569f9b19eb26f92dc6153db8f332077822da56e05",
+  "path": "/Users/hyunho/projects/molecule-edit/latent-edit-fm-qubo/src/latent_edit/codec/chembl_solver_codec_v2_site_ordering.py",
+  "schema_version": "chembl_solver_codec_v2.site_ordering.v1",
+  "sha256": "d132e44030b9e482028c5552d26620c9736a7807dc1e89dd12c50c0df57e312f",
+  "status": "ACTIVE_FOR_CODEC_V2",
+  "v1_source_modified": false
+}

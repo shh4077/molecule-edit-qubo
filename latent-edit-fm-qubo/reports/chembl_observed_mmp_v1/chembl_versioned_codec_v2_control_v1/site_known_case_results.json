@@ -1,0 +1,16 @@
+{
+  "atom_renumber_exact_count": 52,
+  "canonical_reload_exact_count": 52,
+  "exact_case_count": 52,
+  "known_case_count": 52,
+  "product_semantics_preservation_exact_count": 52,
+  "production_key_candidate_total": 78,
+  "production_key_exact_count": 78,
+  "random_renumber_failure_count": 0,
+  "random_renumber_trial_count": 1040,
+  "raw_position_preservation_exact_count": 52,
+  "silent_drop_count": 0,
+  "slot_preservation_exact_count": 52,
+  "status": "PASSED",
+  "unexpected_count": 0
+}

@@ -1,0 +1,18 @@
+{
+  "failed": 0,
+  "passed": 14,
+  "runner": "direct deterministic test-function invocation because the data environment does not contain pytest",
+  "status": "PASSED",
+  "suites": {
+    "phase_a_unit": {
+      "failed": 0,
+      "passed": 4,
+      "status": "PASSED"
+    },
+    "phase_a_report_contract": {
+      "failed": 0,
+      "passed": 10,
+      "status": "PASSED"
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "all_remote_target_exact_count": 2,
+  "all_remote_target_expected_count": 2,
+  "application_reload_exact_count": 2703,
+  "bit_roundtrip_exact_count": 2703,
+  "canonical_isomeric_product_exact_count": 2703,
+  "corruption_tests": {
+    "inapplicable_ez_target_accepted_count": 0,
+    "nearest_target_projection_count": 0,
+    "none_fallback_count": 0,
+    "none_nonzero_target_accepted_count": 0,
+    "out_of_range_target_accepted_count": 0,
+    "reserved_action_accepted_count": 0,
+    "status": "PASSED",
+    "target_bit_flip_fallback_count": 0,
+    "target_zero_fallback_count": 0,
+    "wrong_valid_target_same_product_count": 0
+  },
+  "encoded_bit_matrix_sha256": "5989eafcee08699fd837281151a54c19513b7929476b2d6536bb1f2ebbd3047c",
+  "historical_ambiguous_and_remote_52_exact_count": 48,
+  "historical_ambiguous_and_remote_52_expected_count": 52,
+  "invalid_target_accepted_count": 0,
+  "residual_action_exact_count": 2703,
+  "residual_applicable_rows": 3252,
+  "script_exact_count": 2703,
+  "semantic_roundtrip_exact_count": 2703,
+  "silent_fallback_count": 0,
+  "status": "FAILED",
+  "target_class_count_distribution": {
+    "1": 2357,
+    "2": 329,
+    "3": 9,
+    "4": 3,
+    "5": 5
+  },
+  "target_selector_exact_count": 2703,
+  "unexpected_count": 549
+}

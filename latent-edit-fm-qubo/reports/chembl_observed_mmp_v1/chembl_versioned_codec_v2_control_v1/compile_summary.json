@@ -1,0 +1,6 @@
+{
+  "command": ".venv-mmpdb/bin/python -m py_compile src/latent_edit/codec/chembl_solver_codec_v2_target_audit.py scripts/run_chembl_versioned_codec_v2_control.py tests/test_chembl_versioned_codec_v2_control.py",
+  "compiled_file_count": 3,
+  "failed": 0,
+  "status": "PASSED"
+}

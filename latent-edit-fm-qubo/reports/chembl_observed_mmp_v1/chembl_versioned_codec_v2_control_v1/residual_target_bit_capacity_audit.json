@@ -1,0 +1,15 @@
+{
+  "approval_rule": "minimum_selector_bits >= 3",
+  "fixed_width_selector_audit": "CAPACITY_COMPUTED",
+  "maximum_distinct_target_class_count": 6,
+  "maximum_raw_target_count": 6,
+  "minimum_selector_bits": 3,
+  "none_action_canonical_selector": 0,
+  "none_nonzero_selector_policy": "INVALID",
+  "out_of_range_selector_policy": "INVALID",
+  "reserved_action_policy": "INVALID_FOR_ALL_SELECTORS",
+  "selector_capacity": 8,
+  "status": "PASSED",
+  "unused_selector_states_at_maximum_context": 2,
+  "user_approval_required": true
+}

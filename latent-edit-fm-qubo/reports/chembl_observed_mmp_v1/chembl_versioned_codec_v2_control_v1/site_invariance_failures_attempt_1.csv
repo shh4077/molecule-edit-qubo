@@ -1,0 +1,11 @@
+parent_identifier,candidate_count,production_key_exact_count,v1_positions,v2_positions,reload_positions,renumber_positions,reload_identity_exact,renumber_identity_exact
+chembl37:molregno:1042137,3,2,"[1, 2, 0]","[1, 2, 0]","[1, 2, 0]","[1, 2, 0]",True,True
+chembl37:molregno:1101868,2,1,"[1, 0]","[0, 1]","[0, 1]","[0, 1]",True,True
+chembl37:molregno:1368772,1,0,[0],[0],[0],[0],True,True
+chembl37:molregno:2325986,2,1,"[0, 1]","[0, 1]","[0, 1]","[0, 1]",True,True
+chembl37:molregno:2426480,2,1,"[1, 0]","[0, 1]","[0, 1]","[0, 1]",True,True
+chembl37:molregno:25377,2,1,"[0, 1]","[0, 1]","[0, 1]","[0, 1]",True,True
+chembl37:molregno:3304474,3,2,"[1, 2, 0]","[1, 2, 0]","[1, 2, 0]","[1, 2, 0]",True,True
+chembl37:molregno:462093,2,1,"[1, 0]","[0, 1]","[0, 1]","[0, 1]",True,True
+chembl37:molregno:476491,2,1,"[1, 0]","[0, 1]","[0, 1]","[0, 1]",True,True
+chembl37:molregno:774057,1,0,[0],[0],[0],[0],True,True

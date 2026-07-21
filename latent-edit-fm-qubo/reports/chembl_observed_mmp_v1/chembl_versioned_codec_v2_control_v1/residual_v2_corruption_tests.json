@@ -1,0 +1,12 @@
+{
+  "inapplicable_ez_target_accepted_count": 0,
+  "nearest_target_projection_count": 0,
+  "none_fallback_count": 0,
+  "none_nonzero_target_accepted_count": 0,
+  "out_of_range_target_accepted_count": 0,
+  "reserved_action_accepted_count": 0,
+  "status": "PASSED",
+  "target_bit_flip_fallback_count": 0,
+  "target_zero_fallback_count": 0,
+  "wrong_valid_target_same_product_count": 0
+}

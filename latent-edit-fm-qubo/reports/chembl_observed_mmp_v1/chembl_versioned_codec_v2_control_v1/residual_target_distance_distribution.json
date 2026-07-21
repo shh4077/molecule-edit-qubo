@@ -1,0 +1,29 @@
+{
+  "all_candidate_target_distance_distribution": {
+    "0": 3302,
+    "1": 11,
+    "10": 1,
+    "11": 6,
+    "13": 7,
+    "14": 1,
+    "18": 1,
+    "2": 39,
+    "3": 310,
+    "4": 79,
+    "5": 8,
+    "6": 25,
+    "7": 5,
+    "8": 17,
+    "9": 19
+  },
+  "distance_definition": "minimum atom graph distance between residual target bond endpoints and new attachment bond endpoints; shared endpoint is distance 0",
+  "ground_truth_target_distance_distribution": {
+    "0": 3250,
+    "3": 2
+  },
+  "local_ground_truth_target_count": 3250,
+  "maximum_candidate_target_distance": 18,
+  "maximum_ground_truth_target_distance": 3,
+  "remote_ground_truth_target_count": 2,
+  "status": "PASSED"
+}

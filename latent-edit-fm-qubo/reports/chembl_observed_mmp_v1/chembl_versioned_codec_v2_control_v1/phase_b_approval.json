@@ -1,0 +1,12 @@
+{
+  "approved_layout": "SITE7+INSERT15+RESIDUAL_TARGET3+RESIDUAL_ACTION2=TOTAL27",
+  "approved_target_bits": 3,
+  "approved_total_bits": 27,
+  "fm": false,
+  "model_training": false,
+  "phase_b_scope": "codec_v2_residual_site_compatibility_regression_and_single_full_replay",
+  "qubo": false,
+  "solver": false,
+  "status": "APPROVED",
+  "v1_immutable": true
+}

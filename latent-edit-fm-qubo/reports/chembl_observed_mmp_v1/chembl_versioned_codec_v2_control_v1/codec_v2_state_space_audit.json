@@ -1,0 +1,29 @@
+{
+  "aliases": 0,
+  "collisions": 0,
+  "invalid_residual_states_by_target_class_count": {
+    "1": 29,
+    "2": 27,
+    "3": 25,
+    "4": 23,
+    "5": 21,
+    "6": 19
+  },
+  "invalid_state_projection": false,
+  "maximum_context_invalid_residual_states": 19,
+  "maximum_context_valid_residual_states": 13,
+  "maximum_observed_target_class_count": 6,
+  "parent_conditional_valid_state_count": "PENDING_FULL_REPLAY",
+  "residual_block_binary_states": 32,
+  "status": "PARTIAL_PARENT_CONDITIONAL_PENDING_FULL_REPLAY",
+  "total_binary_states": 134217728,
+  "total_bits": 27,
+  "valid_residual_states_by_target_class_count": {
+    "1": 3,
+    "2": 5,
+    "3": 7,
+    "4": 9,
+    "5": 11,
+    "6": 13
+  }
+}

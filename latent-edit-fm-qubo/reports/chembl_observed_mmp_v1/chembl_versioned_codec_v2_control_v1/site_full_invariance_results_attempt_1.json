@@ -1,0 +1,28 @@
+{
+  "atom_renumber_exact_count": 129291,
+  "candidate_count_distribution": {
+    "1": 87991,
+    "2": 32772,
+    "3": 7360,
+    "4": 1064,
+    "5": 93,
+    "6": 13,
+    "7": 2
+  },
+  "candidate_count_mismatch_count": 0,
+  "candidate_total": 180428,
+  "canonical_reload_exact_count": 129291,
+  "chemically_equivalent_key_member_count": 372,
+  "failure_count": 10,
+  "ordering_checksum": "7f9f6b2f496bb889c90d7aa9a077ea4959781576f9814f8565e09c8cb46f3379",
+  "original_slot_preservation_exact_count": 129291,
+  "production_key_exact_count": 180418,
+  "signature_collision_count": 0,
+  "silent_drop_count": 0,
+  "slot_mismatch_count": 4,
+  "stable_identity_exact_count": 129295,
+  "stable_identity_mismatch_count": 0,
+  "status": "FAILED",
+  "unexpected_count": 0,
+  "unique_parent_count": 129295
+}
